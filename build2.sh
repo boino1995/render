@@ -5,6 +5,7 @@ set -o errexit # Exit immediately if a command fails
 echo "Downloading custom binary..."
 npm install express
 npm install cors
+python -m pip install urllib3
 python -m pip install "lxml>=5.1.0"
 python3 -m pip install --no-deps git+https://github.com/WesleySouto/streamlink.git
 streamlink
