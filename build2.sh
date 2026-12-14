@@ -13,7 +13,7 @@ python3 -m  pip install  --break-system-packages requests pycryptodome certifi p
 pwd
 #curl -L -o /opt/render/project/src/.venv/lib/python3.14/site-packages/streamlink/plugin/api/http_session.py -H "Authorization: Bearer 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"   https://raw.githubusercontent.com/boino1995/files/refs/heads/main/http_session.py
 
-streamlink
+/opt/render/.local/bin/streamlink
 
 # 2. Make it executable
 echo "Making binary executable..."
