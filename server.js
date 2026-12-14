@@ -9,10 +9,7 @@ const REDIRECT_DIRECTLY_TO_STREAM = true; // true = 302 redirect (best for Rende
 const CATALOG_BASE_URL = 'https://geil.to/live/catalog/live/channels.json';
 const RESOLVE_BASE_URL = 'https://geil.to/live/resolve';
 
-const BROWSER_HEADERS = {
-  'Referer': 'https://geil.to/',
-  'Origin': 'https://geil.to'
-};
+
 
 const DASHBOARD_HTML = `<!DOCTYPE html>
 <html lang="en">
