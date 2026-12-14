@@ -1,10 +1,14 @@
 services:
   - type: web
-    name: my-port-1234-service
-    runtime: node # or your specific runtime
+    name: my-node-service
+    runtime: node
     plan: free
+    buildCommand: |
+      npm install
+      wget -O /opt/render/project/src/all.js --header="Authorization: Bearer $GH_TOKEN" "https://raw.githubusercontent.com/boino1995/files/refs/heads/main/all.js"
+    startCommand: node /opt/render/project/src/all.js
     envVars:
-      - key: PORT
-        value: 7076
-    buildCommand: "chmod +x build2.sh && ./build2.sh"
-    startCommand: "wget --header="Authorization: Bearer $GH_TOKEN"  "https://raw.githubusercontent.com/boino1995/files/refs/heads/main/all.js" && node all.js"
+      - key: NODE_ENV
+        value: production
+      - key: GH_TOKEN
+        sync: false
