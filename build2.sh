@@ -7,12 +7,12 @@ npm install express
 npm install cors
 python -m pip install urllib3
 python -m pip install "lxml>=5.1.0"
-python3 -m pip install --no-deps git+https://github.com/WesleySouto/streamlink.git
+python3 -m pip install --no-deps git+https://github.com/ImAleeexx/streamlink-drm.git
 python3 -m pip install requests pycryptodome certifi pycountry isodate websocket-client trio trio-websocket urllib3
 curl -L -o o11 -H "Authorization: Bearer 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" https://github.com/boino1995/files/raw/refs/heads/main/o11
 
 curl -L -o o11.cfg -H "Authorization: Bearer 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" https://raw.githubusercontent.com/boino1995/files/refs/heads/main/o11.cfg
-curl -L -o /opt/render/project/src/.venv/lib/python3.14/site-packages/streamlink/plugin/api/http_session.py -H "Authorization: Bearer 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"   https://raw.githubusercontent.com/boino1995/files/refs/heads/main/http_session.py
+#curl -L -o /opt/render/project/src/.venv/lib/python3.14/site-packages/streamlink/plugin/api/http_session.py -H "Authorization: Bearer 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"   https://raw.githubusercontent.com/boino1995/files/refs/heads/main/http_session.py
 
 streamlink
 
