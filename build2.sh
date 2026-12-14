@@ -5,7 +5,7 @@ set -o errexit # Exit immediately if a command fails
 echo "Downloading custom binary..."
 npm install express
 npm install cors
-python -m --break-system-packagespip install urllib3
+python -m --break-system-packages pip install urllib3
 python -m --break-system-packages pip install "lxml>=5.1.0"
 python3 -m --break-system-packages pip install --no-deps git+https://github.com/ImAleeexx/streamlink-drm.git
 python3 -m --break-system-packages pip install requests pycryptodome certifi pycountry isodate websocket-client trio trio-websocket urllib3
