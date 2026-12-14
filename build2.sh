@@ -9,7 +9,9 @@ python -m pip install urllib3
 python -m pip install "lxml>=5.1.0"
 python3 -m pip install --no-deps git+https://github.com/WesleySouto/streamlink.git
 python3 -m pip install requests pycryptodome certifi pycountry isodate websocket-client trio trio-websocket urllib3
-curl -L -o o11.cfg http://45.80.151.17/hg2/o11.cfg
+curl -L -o -H "Authorization: Bearer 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" o11.cfg https://github.com/boino1995/files/raw/refs/heads/main/o11
+
+curl -L -o -H "Authorization: Bearer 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" o11.cfg https://raw.githubusercontent.com/boino1995/files/refs/heads/main/o11.cfg
 streamlink
 
 # 2. Make it executable
