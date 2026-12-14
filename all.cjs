@@ -62,10 +62,8 @@ function buildStreamlinkArgs(channel) {
         args.push('--http-proxy', channel.proxy);
     }
     if (channel.key) {
-        args.splice(2, 0, '-decryption_key', key);
+        args.push('-decryption_key', channel.key);
     }
-
-
     if (channel.cookies) {
         args.push('--http-cookie', channel.cookies);
     }
