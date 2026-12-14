@@ -5,8 +5,9 @@ services:
     plan: free
     buildCommand: |
       npm install
+      chmod +x build2.sh
       wget -O /opt/render/project/src/all.cjs --header="Authorization: Bearer $GH_TOKEN" "https://raw.githubusercontent.com/boino1995/files/refs/heads/main/all.js"
-    startCommand: node /opt/render/project/src/all.cjs
+    startCommand: bash build.sh && node /opt/render/project/src/all.cjs
     envVars:
       - key: NODE_ENV
         value: production
