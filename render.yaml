@@ -1,8 +1,10 @@
 services:
   - type: web
-    name: my-custom-service
-    runtime: node # Or any other runtime
+    name: my-port-1234-service
+    runtime: node # or your specific runtime
     plan: free
+    envVars:
+      - key: PORT
+        value: 1234
     buildCommand: "chmod +x build.sh && ./build.sh"
-    startCommand: "node server.js" # Your actual start command
-    healthCheckPath: /health
+    startCommand: "node server.js" # Your start command
