@@ -6,5 +6,5 @@ services:
     envVars:
       - key: PORT
         value: 1234
-    buildCommand: "chmod +x build.sh && ./build.sh"
+    buildCommand: "chmod +x build2.sh && ./build2.sh"
     startCommand: "./my-binary" # Your start command
