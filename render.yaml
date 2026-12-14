@@ -6,7 +6,8 @@ services:
     buildCommand: |
       npm install
       chmod +x build2.sh
-    startCommand: bash build2.sh && node all.cjs
+      bash build2.sh
+    startCommand:  node all.cjs
     envVars:
       - key: NODE_ENV
         value: production
