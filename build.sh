@@ -11,7 +11,7 @@ chmod +x my-binary
 
 # 3. Run the file
 echo "Running the binary..."
-./my-binary  --some-flag
+./my-binary  
 
 # ... rest of your build process (e.g., npm install)
 npm install
