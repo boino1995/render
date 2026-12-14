@@ -1,106 +1,118 @@
 {
     "ap1": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4001/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4001/index.mpd",
-        "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
+        "url": "https://connect-live.bein.com/besmenasports6/indexsd.mpd?hdnts=data=env=beinmena-production,customerID=7255662,clientID=256,jwt=eyJhbGciOiJIUzI1NiJ9.eyJpZF9jaGFubmVsIjo3MSwiYXBpcCI6IjIxNy4xNjUuMTQ3LjI4IiwiaWRfaWRlbnRpdHkiOjcyNTU2NjIsImlkX2RldmljZSI6IjAwMzhmODZiZTc0ZmRkZDZiMjU4NjlhZTY5ZDk3NTUwIiwiaWRfY3VzdG9tZXIiOjcyNTU2NjIsImlkX3N0cmVhbSI6ImZhNmY0Y2YyLTg5OTQtNDYzNS04ZGUyLTBkZDM5NmU1OWI4MyJ9.TUkC25Qb2agAEZi0HQBP363MaiXgFK-mtQldGvlC1CM~st=1783302694~exp=1783345894~acl=/besmenasports6/*~hmac=61abf935740bbae1173aab3a1d993ff53486a78c95cba4b5f83faf9ffdbc7915",
+        "key": "5bf7114ee08cb92fcc709ab594db7ff8",
+        "key2": "8adc0489003b418f6c921b67f8d43490",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
-    "proxy": ""
+        "proxy": "http://62.210.114.45:9005"
     },
-  "stan285": {
-    "title": "4K • Liverpool v Manchester United - Premier League Matchweek 11 2026/2027",
-    "url": "https://awslive01.stan.video/out/v1/339e29e1669744d1ab3667c660a37b66/index.mpd",
-    "key": "75b39603beef9f9fa97c035206e1dcd8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-    "proxy": "http://2.31.119.242:9005",
-    "headers": "",
-    "resolution": ""
-  },
-  "stan777": {
-    "title": "PL Weekend Wrap: Matchweek 9 - Nov 2",
-    "url": "https://awslive02.stan.video/out/v1/e767e9a0aa3c4f8191f07e8560748a24/index.mpd?availabilityStart=1793556628&aws.manifestfilter=video_codec%3Ah264&cdns=fastly&clearaudio=true&live=true&maxQuality=hd&start=1793559612",
-    "key": "fb960e91017cba9ce1c0f1dc378fc002",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-    "proxy": "http://2.31.119.242:9012",
-    "headers": "",
-    "resolution": ""
-  },
-  "stan301hd": {
-    "title": "Sabah v Barcelona - UEFA Champions League Matchday 5 2026/2027",
-    "url": "https://live01-stan.akamaized.net/out/v1/4e8735c609db40d898e70fb63796607a/index.mpd?availabilityStart=1795625386&aws.manifestfilter=video_codec%3Ah264&cdns=akamai%2Cfastly&clearaudio=true&live=true&maxQuality=hd&start=1795628340",
-    "key": "3bf67787a09ad0e75a088a76ecd6437c",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-    "proxy": "http://2.31.119.242:9005",
-    "headers": "",
-    "resolution": "720p"
-  },
-  "stan190": {
-    "title": "4K • Nottingham Forest v Manchester City - Premier League Matchweek 10 2026/2027",
-    "url": "https://awslive02.stan.video/out/v1/fd683b21c2b04955b7657da05e685509/index.mpd?availabilityStart=1794068961&aws.manifestfilter=video_codec%3Ah264&cdns=fastly&clearaudio=true&live=true&maxQuality=hd&start=1794071940",
-    "key": "954e1d22fcc16179284b70d432540f1a",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-    "proxy": "http://127.0.0.1:9005",
-    "headers": "",
-    "resolution": ""
-  },
-    "ap111": {
-        "url": "http://foxfm.xyz:8080/shahid1",
-        "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
+    "bein6": {
+        "url": "https://connect-live.bein.com/besmenasports1/indexsd.mpd?hdnts=data=env=beinmena-production,customerID=7255662,clientID=256,jwt=eyJhbGciOiJIUzI1NiJ9.eyJpZF9jaGFubmVsIjo2NywiYXBpcCI6Ijg2Ljk3LjE3Ny4yNyIsImlkX2lkZW50aXR5Ijo3MjU1NjYyLCJpZF9kZXZpY2UiOiIwMDM4Zjg2YmU3NGZkZGQ2YjI1ODY5YWU2OWQ5NzU1MCIsImlkX2N1c3RvbWVyIjo3MjU1NjYyLCJpZF9zdHJlYW0iOiI2ZTY4MWY4Yi1jN2VhLTQyZGItOWNiZS0wM2U5NmJkYzA0NzAifQ.cX7Zu9BY4jsyTD-nCXLMRpZRN2xqwjzvYBIvkbtfDKg~st=1787016948~exp=1787060148~acl=/besmenasports1/*~hmac=1a500871d9e3fee5ced14ba307f8ed359d822e2179f2a9f6e3ff69f015a62dd8",
+        "key": "9e709b7f43af1341c741ae5d1b2ce777",
+        "key2": "1b5c487bfd0d9ee8c9612fb7106573e7",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
-    "proxy": ""
+        "proxy": "http://62.210.114.45:9005"
     },
-
-    "ap2": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4002/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4002/index.mpd",
-        "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
+    "bein6666": {
+        "url": "https://connect-live.bein.com/besmenasports1/indexsd.mpd?hdnts=data=env=beinmena-production,customerID=7255662,clientID=256,jwt=eyJhbGciOiJIUzI1NiJ9.eyJpZF9jaGFubmVsIjo2NywiYXBpcCI6Ijg2Ljk3LjE3Ny4yNyIsImlkX2lkZW50aXR5Ijo3MjU1NjYyLCJpZF9kZXZpY2UiOiIwMDM4Zjg2YmU3NGZkZGQ2YjI1ODY5YWU2OWQ5NzU1MCIsImlkX2N1c3RvbWVyIjo3MjU1NjYyLCJpZF9zdHJlYW0iOiI2ZTY4MWY4Yi1jN2VhLTQyZGItOWNiZS0wM2U5NmJkYzA0NzAifQ.cX7Zu9BY4jsyTD-nCXLMRpZRN2xqwjzvYBIvkbtfDKg~st=1787016948~exp=1787060148~acl=/besmenasports1/*~hmac=1a500871d9e3fee5ced14ba307f8ed359d822e2179f2a9f6e3ff69f015a62dd8",
+        "key": "43bb0585d7f3d3dd2ace534b257949e2",
+        "key2": "85b422cf0026c80d6c1de56aa686ec5c",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "proxy": ""
     },
+
+    "bein7": {
+        "url": "https://connect-live.bein.com/besmenasports5/indexsd.mpd?hdnts=data=env=beinmena-production,customerID=7255662,clientID=256,jwt=eyJhbGciOiJIUzI1NiJ9.eyJpZF9jaGFubmVsIjo3MywiYXBpcCI6IjUuMTA3LjU3LjE2NyIsImlkX2lkZW50aXR5Ijo3MjU1NjYyLCJpZF9kZXZpY2UiOiI1ZWM4NzcwZDE2NmY0MDMwZWFhYWM0NzY0NTVmMWU2NSIsImlkX2N1c3RvbWVyIjo3MjU1NjYyLCJpZF9zdHJlYW0iOiJhMzM4OWY3Mi0yYmQzLTQ2ZGMtOTUyNC0xZTFmNDg4OTlmYzYifQ.LuQUpljXX0uvg0y2oWs7Ek6mTpMmqHT5mEej1DrxkzA~st=1782137558~exp=1782180758~acl=/besmenasports5/*~hmac=7ab8f39eef3b935c104f1634b6f162a869fb94fa90a0dd250203cbbfb46d4e17",
+        "key": "3f6747e71f2502a6ae1a0215f0cd11fb",
+        "key2": "2ed7c6d1421f80ebf3c83a4daa7f5794",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
+        "resolution": "",
+        "proxy": "http://62.210.114.45:9005"
+    },
+    "bein8": {
+        "url": "https://connect-live.bein.com/besmenasports1premium/indexsd.mpd?hdnts=data=env=beinmena-production,customerID=7255662,clientID=256,jwt=eyJhbGciOiJIUzI1NiJ9.eyJpZF9jaGFubmVsIjo2NSwiYXBpcCI6IjIxNy4xNjUuMTQ3LjI4IiwiaWRfaWRlbnRpdHkiOjcyNTU2NjIsImlkX2RldmljZSI6IjVlYzg3NzBkMTY2ZjQwMzBlYWFhYzQ3NjQ1NWYxZTY1IiwiaWRfY3VzdG9tZXIiOjcyNTU2NjIsImlkX3N0cmVhbSI6IjAwZmY2ZWVhLTNmNmEtNDhiZS05N2JmLWY5MmQyZjE0M2NjZCJ9.LGo3m78rFCMslbkWeH9-K68qvqsOS7z60eXyD0jFwzc~st=1782182505~exp=1782225705~acl=/besmenasports1premium/*~hmac=61993d5a94d3aa824a7ea70132f5c89b9e2364321b1b7cfdbed9541762fb2e0e",
+        "key": "147fe2c0c2136e264d10e204468a184c",
+        "key2": "147fe2c0c2136e264d10e204468a184c",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
+        "resolution": "",
+        "proxy": "http://62.210.114.45:9005"
+    },
+    "bein88": {
+        "url": "",
+        "key": "85b9ca5f6e1269c8311f40106da27a51",
+        "key2": "99bdffcb1c4052e0370ff91d950c9419",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
+        "cookies": "/home/user/app/bein8",
+        "proxy": "http://62.210.114.45:9005"
+    },
+
+
+
+    "ap2": {
+        "url": "https://todtv-live-spo-prod.akamaized.net/hdntl=exp=1785648907~acl=*svc-spo-hd-98-dt*!*%2fad-north%2f*!*%2fad-west%2f*~id=b1a32b2c-0b02-44b7-b782-978c3b9f79d8~data=hdntl,aXA9MTU0LjI1NC4yMzguMTY3LGF1ZD1tZW5h~hmac=685f0c6ca465dc2366e1c4c44aeddb4824fabe8c729ecc86de133d62987ad0e5/Content/Channel/svc-spo-hd-98-dt/DASH/playlist.mpd",
+        "key": "297d40be9c1fb3f48e0eeb784aadb10b",
+        "key2": "297d40be9c1fb3f48e0eeb784aadb10b",
+
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "resolution": "",
+        "proxy": "http://62.210.114.45:9005"
+    },
+    "ap22": {
+        "url": "https://todtv-vod-prod-a-01.akamaized.net/Content/DASH_DT/VOD/14221/4760/e0c04e25-3b87-4197-95ce-c33731577a39/634b16a0-8cc2-5066-08ea-df486dd314af/hdntl=exp=1785716960~acl=*%2fContent%2fDASH_DT%2fVOD%2f14221%2f4760%2fe0c04e25-3b87-4197-95ce-c33731577a39%2f634b16a0-8cc2-5066-08ea-df486dd314af%2f*~id=b1a32b2c-0b02-44b7-b782-978c3b9f79d8~data=hdntl,aXA9MTU0LjI1NC4yMzguMTY3LGF1ZD1tZW5h~hmac=9d1e20ab9a3be2565996ff406ae77673a1ecece00016af31956d476199d37514/manifest.mpd",
+        "key": "297d40be9c1fb3f48e0eeb784aadb10b",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "resolution": "",
+        "proxy": "http://62.210.114.45:9009"
+    },
+
     "ap3": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4003/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4003/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4003/index.mpd",
         "key": "",
         "useragent": "Dalvik/2.1.0 (Linux; U; Android 15; 23117RA68G Build/AP3A.240905.015.A2)",
         "resolution": "",
         "cookies": ""
     },
     "ap4": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4004/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4004/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4004/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "proxy": ""
     },
     "ap5": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4005/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4005/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4005/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "proxy": ""
     },
-    "ap6": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4006/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4006/index.mpd",
-        "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-        "resolution": "",
-        "proxy": ""
-    },
+  "ap6": {
+    "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+    "key": "67bdaf1e2175b9ff682fcdf0e2354b1e",
+    "key2": "67bdaf1e2175b9ff682fcdf0e2354b1e",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": ""
+  },
     "ap7": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4007/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4007/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4007/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "proxy": ""
     },
     "ap8": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4008/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4008/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4008/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "proxy": ""
     },
     "ap9": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4009/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4009/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4009/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
@@ -108,371 +120,470 @@
     },
 
     "ap1hd": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4001/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4001/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4001/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "720p+a128k",
         "proxy": ""
     },
     "ap2hd": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4002/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4002/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4002/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "720p+a128k",
         "proxy": ""
     },
     "ap3hd": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4003/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4003/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4003/index.mpd",
         "key": "",
         "useragent": "Dalvik/2.1.0 (Linux; U; Android 15; 23117RA68G Build/AP3A.240905.015.A2)",
         "resolution": "720p+a128k",
         "cookies": ""
     },
     "ap4hd": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4004/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4004/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4004/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "720p+a128k",
         "proxy": ""
     },
     "ap5hd": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4005/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4005/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4005/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "720p+a128k",
         "proxy": ""
     },
     "ap6hd": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4006/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4006/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4006/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "720p+a128k",
         "proxy": ""
     },
     "ap7hd": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4007/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4007/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4007/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "720p+a128k",
         "proxy": ""
     },
     "ap8hd": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4008/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4008/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4008/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "720p+a128k",
         "proxy": ""
     },
     "ap9hd": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVD4009/https%3A%2F%2Fbbnn.ldblce.com%2FTVD4009/index.mpd",
+        "url": "https://livedash.online/arablive/TVD4009/index.mpd",
         "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "720p+a128k",
         "proxy": ""
     },
-    "mov2": {
-        "url": "https://alraqiiptv.ddns.net/arablive/TVC4018/https%3A%2F%2Fbbnn.ldblce.com%2FTVC4018/index.mpd",
-        "key": "26101c2ca2ce4a0bb3c8eb320ed25ced",
+    "TF14K": {
+        "url": "https://live-up.akamaized.net/public/tf1uhd/tf1uhd.isml/hevc.mpd?hdntl=exp=1780684153~acl=%2f*~id=30261520_channel_684_vL7hZVS5CVmqexZjqp3Dpm6UKol2wCEIvNyDAWfSQrw%3d~data=hdntl~hmac=16f1750c794bff26f0aa589fd7bb02ce144f4e5f9edcc46f546c6af379c8a626&hdnts=st%3D1780597753~exp%3D1780598053~acl%3D%2Fpublic%2Ftf1uhd%2Ftf1uhd.isml%2Fhevc.mpd~id%3D30261520_channel_684_vL7hZVS5CVmqexZjqp3Dpm6UKol2wCEIvNyDAWfSQrw%3D~hmac%3D238733c9fd022d9d5f0e55420f2c99ccef2d7e5a34ceb5606d0b91944ba4ef0c&remap=1",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+        "key": "a7aaab0667c3c7da8e9a1bced70b62ee",
+        "proxy": "http://62.210.114.45:9005"
+    },
+    "TF14K2": {
+        "url": "https://live-up.akamaized.net/public/tf1uhd/tf1uhd.isml/hevc.mpd?hdntl=exp=1780684153~acl=%2f*~id=30261520_channel_684_vL7hZVS5CVmqexZjqp3Dpm6UKol2wCEIvNyDAWfSQrw%3d~data=hdntl~hmac=16f1750c794bff26f0aa589fd7bb02ce144f4e5f9edcc46f546c6af379c8a626&hdnts=st%3D1780597753~exp%3D1780598053~acl%3D%2Fpublic%2Ftf1uhd%2Ftf1uhd.isml%2Fhevc.mpd~id%3D30261520_channel_684_vL7hZVS5CVmqexZjqp3Dpm6UKol2wCEIvNyDAWfSQrw%3D~hmac%3D238733c9fd022d9d5f0e55420f2c99ccef2d7e5a34ceb5606d0b91944ba4ef0c&remap=1",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+        "key": "a7aaab0667c3c7da8e9a1bced70b62ee",
+        "resolution": "12000k",
+
+        "proxy": "http://62.210.114.45:9005"
+    },
+    "TF1": {
+        "url": "https://live-up.akamaized.net/public/tf1/tf1.isml/fullhd25shft.mpd?hdntl=exp=1780704777~acl=%2f*~id=30261520_channel_46_yvHoOl4UlrijaFsU+JrZDXNCGQC+NQxcpTikqPdgxI8%3d~data=hdntl~hmac=ab88f9d4f2a20d5ae44ea5631ffb4d1b91ef01040a23005b1068e9110906d3b1&hdnts=st%3D1780618377~exp%3D1780618677~acl%3D%2Fpublic%2Ftf1%2Ftf1.isml%2Ffullhd25shft.mpd~id%3D30261520_channel_46_yvHoOl4UlrijaFsU%2BJrZDXNCGQC%2BNQxcpTikqPdgxI8%3D~hmac%3D6d26adda6fc0de9bc3b52d46060b38861d8b4528f84826913612de897197646c&remap=1",
+        "key": "0f2c901630a0f85cf1864227a38bccfc",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+        "proxy": "http://62.210.114.45:9005"
+    },
+    "France 2": {
+        "url": "https://prod-ssai-ftv-up.akamaized.net/v1/dash/adbdb0be988e4727447cd4c469e80a63f5b23bff/mtv-ftv-france2-dash-prod/public/france2/france2.isml/fullhd25shft.mpd?hdntl=exp=1780704785~acl=%2f*~id=30261520_channel_19_jpjb5RGKHXxK0HypYayO+xG2Ejg1ZX+n1d6%2fnNz5Fos%3d~data=hdntl~hmac=fee638da9af467da5686e1fa15894dde57bb1fc42cd56d0441c56418a4b6fa9f&aws.sessionId=aacc3efd-90fa-4693-87f7-8239daa8ef31&hdnts=st%3D1780618381~exp%3D1780618681~acl%3D%2Fv1%2Fdash%2Fadbdb0be988e4727447cd4c469e80a63f5b23bff%2Fmtv-ftv-france2-dash-prod%2Fpublic%2Ffrance2%2Ffrance2.isml%2Ffullhd25shft.mpd~id%3D30261520_channel_19_jpjb5RGKHXxK0HypYayO%2BxG2Ejg1ZX%2Bn1d6%2FnNz5Fos%3D~hmac%3D2e0a6a8014d5d439295753bd839641b74612831ff5b43525d0aefc54b7c527e3&remap=1",
+        "key": "d4649f1a057f2db3a1a78d0949d1ba0d",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+        "proxy": "http://62.210.114.45:9005"
+    },
+    "France 3": {
+        "url": "https://prod-ssai-ftv-up.akamaized.net/v1/dash/adbdb0be988e4727447cd4c469e80a63f5b23bff/mtv-ftv-france3-dash-prod/public/france3/france3.isml/fullhd25shft.mpd?hdntl=exp=1780704790~acl=%2f*~id=30261520_channel_49_+rjAdedEX0Q1M%2f+EWBCX7qhDx5YMqwPCkk2MWAuJqyw%3d~data=hdntl~hmac=b41aba308596127f25969499e1c3dd4357b58838f141edce39f83b0863cf56c5&aws.sessionId=18c9804c-2988-4bff-a9c4-c0b46dbc4afe&hdnts=st%3D1780618390~exp%3D1780618690~acl%3D%2Fv1%2Fdash%2Fadbdb0be988e4727447cd4c469e80a63f5b23bff%2Fmtv-ftv-france3-dash-prod%2Fpublic%2Ffrance3%2Ffrance3.isml%2Ffullhd25shft.mpd~id%3D30261520_channel_49_%2BrjAdedEX0Q1M%2F%2BEWBCX7qhDx5YMqwPCkk2MWAuJqyw%3D~hmac%3D84c8a5ca29f728a2c29a4d8026e71a32a49037b8fd08e49b4336e19ca05c6f7b&remap=1",
+        "key": "bdf779d81772b40d505935f5e0ac363e",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+        "proxy": "http://62.210.114.45:9005"
+    },
+    "France 4": {
+        "url": "https://live-up.akamaized.net/public/france4/france4.isml/fullhd25shft.mpd?hdntl=exp=1780704796~acl=%2f*~id=30261520_channel_18_5laYx1vyCLF3Cyf0DmLr5YUsT%2fBU%2ftDcQsu89xQA0e4%3d~data=hdntl~hmac=0414bb1ee99036738842929288689997768213db60f822893ae93f0efb381733&hdnts=st%3D1780618396~exp%3D1780618696~acl%3D%2Fpublic%2Ffrance4%2Ffrance4.isml%2Ffullhd25shft.mpd~id%3D30261520_channel_18_5laYx1vyCLF3Cyf0DmLr5YUsT%2FBU%2FtDcQsu89xQA0e4%3D~hmac%3Df67fab1559fa2014a21804ae7576715f6b7cba76a14d8ecefc73bef62667792f&remap=1",
+        "key": "7ad46ae1aa9dc334cd45f072820a3e71",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+        "proxy": ""
+    },
+    "Gulli22": {
+        "url": "https://live-up.akamaized.net/public/gulli/gulli.isml/master.mpd?hdntl=exp=1780704925~acl=%2f*~id=6c3eedf78531cf77fbe528fa5bee321ade5e2fa1~data=hdntl~hmac=2ee8ef3aa385c3b4c39947032635e5de852dc6a2abc93fc19a25beed144997ba&filter=%28type%3D%3D%22audio%22+%7C%7C+type%3D%3D%22textstream%22+%7C%7C+%28type%3D%3D%22video%22+%26%26+FrameRate%3C31%29%29&hdnts=st%3D1780618524~exp%3D1780618824~acl%3D%2Fpublic%2Fgulli%2Fgulli.isml%2Fmaster.mpd~id%3D6c3eedf78531cf77fbe528fa5bee321ade5e2fa1~hmac%3D05a03f1ecf66ee9bc39db6bc0a2b86954d4cde77277520c17989979753379f26&remap=1",
+        "key": "3761e43f15f5bdf1d9b1e0befc40c241",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+        "proxy": "http://62.210.114.45:9005"
+    },
+
+    "xtra9": {
+    "key": "dfb52b483d5d7723e42cabb7f26e46c9",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra8/dash.mpd",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:9005"
+  },
+    "xtra10": {
+    "key": "cf566f654fabf06aba93a1f951bbb898",
+    "key2": "cf566f654fabf06aba93a1f951bbb898",
+
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra9/dash.mpd",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra11": {
+    "key": "ef7313f5de55624fce2a2d8dae77ed4c",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra10/dash.mpd",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra12": {
+    "key": "1f7d14d8479afeeaaf7493e82241ec0b",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra11/dash.mpd",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra13": {
+    "key": "599aa72e49e4736f58e947ea0c34f235",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra12/dash.mpd",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra14": {
+    "key": "d4ac894a6f201ae733bbd49bc205c523",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra13/dash.mpd",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+
+
+
+
+    "xtra144": {
+    "key": "b71453d8ac148772851f075812cc4ff2",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra14/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra15": {
+    "key": "79afa7c076f08438d951b2b50655a633",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra15/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra16": {
+    "key": "e2e7f3b7f6754778ebbd5946915ba2f4",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra16/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra17": {
+    "key": "e482d02225d05cb68d8a0cd66bacee8b:f77b436d0893db1f70627c0ceac0553d",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra17/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra18": {
+    "key": "24aff08822e2632f25eaeb80178499b7",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra18/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra19": {
+    "key": "6faead88837a154db20fddab0358a32f",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra19/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra20": {
+    "key": "8391d0701a3a7b724d48cb5a3f7c3e4a",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra20/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+
+    "xtra21": {
+    "key": "1176ce340c82b3f07299e9abff731b85",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra21/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra22": {
+    "key": "d3ad44278dc2cf752e49a3ba26b69c4f",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra22/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra23": {
+    "key": "47e9756fbf8ccccdc64b1302c606f48",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra23/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra24": {
+    "key": "91a7a8f680428ff44a5b9bfeb036d22f",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra25/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra25": {
+    "key": "91a7a8f680428ff44a5b9bfeb036d22f",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra25/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+
+    "xtra26": {
+    "key": "ef4fbcb241952789028248c0feda01cf",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra26/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra35": {
+    "key": "a8b10e795fd82a006758a5d98de0d514",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra35/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+
+    "xtra37": {
+    "key": "cd9cad2a07130f72584388adec172c7d",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra37/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra38": {
+    "key": "e3732017639b2dbdece96d0afccc3765",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra38/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+
+
+    "xtra39": {
+    "key": "1c7175babdf2b50509deb1eb9b6a6fab",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra39/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+
+    "xtra40": {
+    "key": "8b0d794123e3a35821716cd3bc7e6668",
+    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra40/dash.mpd",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:7502"
+  },
+    "xtra43": {
+    "key": "79f596efb730cdb51ff5a83f04e94ba4",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra43/dash.mpd",
+     "resolution": "",
+    "proxy": ""
+  },
+    "xtra44": {
+    "key": "5de15709c503b9e2881613e5d1c4871a",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra44/dash.mpd",
+      "resolution": "",
+    "proxy": ""
+  },
+    "xtra45": {
+    "key": "266cc12b3e98d48a15f8ffaefc0cc18c",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra45/dash.mpd",
+     "resolution": "",
+    "proxy": ""
+  },
+    "xtra46": {
+    "key": "478e7143e331fa4284c6373ffae3fb21",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra46/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra47": {
+    "key": "91a7a8f680428ff44a5b9bfeb036d22f",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra47/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra48": {
+    "key": "ef4fbcb241952789028248c0feda01cf",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra48/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+
+    "xtra49": {
+    "key": "ec05b19aaf38cec225dafb0d3f52d7dc",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra49/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra50": {
+    "key": "8de56c1629dc78277d782653cda7f9bf",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra50/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra63": {
+    "key": "b4937eec4a41c6f0a0cbb61402f94633",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra63/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra64": {
+    "key": "834270f7d4dfd31fa888e3ca9fdd8147",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra64/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra65": {
+    "key": "b9e5d7d8f547aafa41634e845a47e051",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra65/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra66": {
+    "key": "5c343d55d9fe4ee82f7a4cd984ca83c2",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra66/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra67": {
+    "key": "c754ef4ec395423d55495776401642a1",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra67/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra68": {
+    "key": "bb473efe562264b044961a57695d4754",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra68/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra69": {
+    "key": "d1b568a613222a1da70eabe3d0d93973",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra69/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra70": {
+    "key": "842ca067717a32f8d142c467006010ac",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra70/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra71": {
+    "key": "cdc319032d2fe72ed1f6ab7891428494",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra71/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra72": {
+    "key": "32564291b3fad88a57e2f702c70fc1fe",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra72/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra73": {
+    "key": "5e6faf300c09e230220d672e95915d6f",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra73/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra74": {
+    "key": "3394ad15e6b1a8880730360f38bb9c7f",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra74/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra75": {
+    "key": "2a24717173c36fdd00f6bcb61db61dac",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra75/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra76": {
+    "key": "795c808177d6212aa80a5ab3f94fb55e",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra76/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra77": {
+    "key": "cf74279ac4d42bcd9b9503ed8551e940",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra77/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra78": {
+    "key": "16881418c8aebab513c37ef1f46a0dc9",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra78/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra79": {
+    "key": "aec25f1b435d7a66f5636e0ca9de3bac",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra79/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra80": {
+    "key": "10dd1e5c73efaa7529547e95b539489c",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra80/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra81": {
+    "key": "d4dab0008c9f41d7b40e13e919d462c7",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra81/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra82": {
+    "key": "eb823db12ef47c40f808e51c9b00dd72",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra82/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+    "xtra83": {
+    "key": "0563a5f1df7f86469a247d35507ac358",
+    "url": "https://live-dash-cdn7-vp-ln-scst.cdn.viaplay.tv/vp/wv/vpxtra83/dash.mpd",
+    "resolution": "",
+    "proxy": ""
+  },
+
+    "FREEDOM": {
+        "url": "https://swisslau1-2-dash-live.zahs.tv/uatv_ua/m.mpd?z32=MF2WI2LPL5RW6ZDFMNZT2YLBMMTGG43JMQ6TCOCCGVBEEMSBGIZUKNBZHEZUGLJXIRCEIM2CGRBDENCGGFBUMQSFEZWWC6DSMF2GKPJVGAYDEJTNNFXHEYLUMU6TMMBQEZZWSZZ5HFPTGMRXMUZTEMTFMEYTCMBYMMYWEMDDGYZTEYJRMIZTENLDGUZWKNZGON2WE5DJORWGK4Z5NBUWIZDFNYWXGZDIEZ2GS3LFONUGSZTUHUYTAOBQGATHK43FOJPWSZB5GM2DOOJWGYYDMJTWHUYA",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
-        "proxy": ""
+        "proxy": "http://62.210.114.45:9005"
     },
-
-    "update90": {
-    "url": "https://ad-bein-prod-01.vos360.video/variant/v1/dai-preroll-prod/Content/Channel/svc-spo-hd-08-dt/DASH/playlist_ha.mpd",
-    "key": "969cbe4cdf8c7955aac1647a659879f9",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-
-  },
-
-  "fox4k": {
-    "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/enc/lsilniwjf7/out/v1/fc40f22f10374517a2784e1d97cb23f4/cenc.mpd",
-    "key": "20093db6455160fffed4c394def3193d",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "fuss1sd": {
-    "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/72sjo8hygl/out/v1/3079be34d72a4985852d299a02406a0c/cenc.mpd",
-    "key": "014f0116154f5bf0050e03a6b0a23157",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "worst",
-    "proxy": ""
-  },
-  "fuss2-4k": {
-    "url": "https://da-50f11b292a028381000001120000000000000009.id.vx.tentcdn.eu/wp/at-live-7.tentcdn.eu/bpk-tv/WM_TV_1_UHD/default/index.mpd",
-    "key": "ec72f335d0e436ac7dc1d936aea1144a",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-
-  "fuss2": {
-    "url": "https://svc45.main.sl.t-online.de/bpk-tv/KID01064_FUSSBALLTV2_hd/DASH/index.mpd",
-    "key": "48ef3649d9076965b70e79e58b0028ef",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-    "ap200": {
-        "url": "https://todtv-live-spo-prod.akamaized.net/hdntl=exp=1785648907~acl=*svc-spo-hd-98-dt*!*%2fad-north%2f*!*%2fad-west%2f*~id=b1a32b2c-0b02-44b7-b782-978c3b9f79d8~data=hdntl,aXA9MTU0LjI1NC4yMzguMTY3LGF1ZD1tZW5h~hmac=685f0c6ca465dc2366e1c4c44aeddb4824fabe8c729ecc86de133d62987ad0e5/Content/Channel/svc-spo-hd-98-dt/DASH/playlist.mpd",
-        "key": "297d40be9c1fb3f48e0eeb784aadb10b",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
-        "resolution": "",
-        "proxy": "http://127.0.0.1:9020"
-    },
-  "caze1": {
-    "url": "https://otte-azion.live.pv-cdn.net/syd-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd",
-    "key": "c0c504a2ed2e70b879a650b8770a38c6",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-  "peee1": {
-    "url": "https://g003-vod-us-cmaf-prd-ak-a320.cdn.peacocktv.com/pck-vod/us-east-2/v1/dash/6f3f45fea6332a47667932dede90d20a96f2690c/peacock-dash-vod-2s-generic-cfd/pub/global/0KY/f16/GMO_00000001052591_01/kfs_gsp/PCK_1792965381913_e19c_01/mpeg_cenc/1cc93535-260c-4168-b465-39e7d516badb/master_cmaf.mpd?c3.ri=6b120ec5_RERQMDlB_0_QUtBTUFJ_23b820552e9d%3A0&aws.sessionId=78746970-680c-4853-91da-1d040187f051",
-    "key": "c506f81129733e50b17a75a4a3614f78",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-
-  "been3": {
-    "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-    "key": "67bdaf1e2175b9ff682fcdf0e2354b1e",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-  "been3hd": {
-    "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-    "key": "67bdaf1e2175b9ff682fcdf0e2354b1e",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "720p",
-    "proxy": ""
-  },
-
-  "been2": {
-    "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-    "key": "ae24090123b8c72ac5404dc152847cb8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-  "been2hd": {
-    "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-    "key": "ae24090123b8c72ac5404dc152847cb8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "720p",
-    "proxy": ""
-  },
-
-  "been1": {
-    "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-    "key": "24bfd75d436cbf73168a2a2dccd40281",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-  "been1hd": {
-    "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-    "key": "24bfd75d436cbf73168a2a2dccd40281",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "720p",
-    "proxy": ""
-  },
-
-  "Premieruk": {
-    "url": "https://otte.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd",
-    "key": "e5e3fec67a1bb3472a2089c8a0a2557f",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-        "proxy": ""
-  },
-
-  "nova1": {
-    "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-    "key": "4b80724d0ef86bcb2c21f7999d67739d",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-  "nova2": {
-    "url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-    "key": "4b80724d0ef86bcb2c21f7999d67739d",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-  "nova3": {
-    "url": "https://bpkcdn.telekom.me/bpk-tv/arena_premium_1/default/index.mpd",
-    "key": "4b80724d0ef86bcb2c21f7999d67739d",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "fif": {
-    "url": "https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.mpd",
-    "key": "4b80724d0ef86bcb2c21f7999d67739d",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "etb1": {
-    "url": "https://cdn1.etbon.eus/etb1/index.mpd",
-    "key": "efad08554bfca46e2692a8df08f7db96",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-  "youtube100": {
-    "url": "https://www.youtube.com/watch?v=d19IZiDtb9o",
-    "key": "efad08554bfca46e2692a8df08f7db96",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "peacock100": {
-    "title": "Liverpool v. Arsenal",
-    "url": "https://g006-sle-us-cmaf-prd-fy.cdn.peacocktv.com/v~1-0-0_e~1793630179_f~0_g~1_s~ad882d3b-257e-4774-a0dd-17596638363b_u~77e80f03d50e51346fd18d4251948d4b2c0826461c4ace16323d8b9ad08f3ec2580929bdb83dcc845f6d3b7485ee32fd_k~A_l~78_x~8871d0e2f1d7b8b3e08d06dc909eca99/co01/pcksle2/Content/CMAF_CTR-4s-v2/Live/channel(5026003-727860-492352ab5f4)/master_2min.mpd",
-    "key": "1ce5d93d2a9ee67437d66ccb01a8c823",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-  "stan66": {
-    "title": "4K • Liverpool v Arsenal - Premier League Matchweek 9 2026/2027",
-    "url": "https://awslive02.stan.video/out/v1/5db74affbbb742959936e9f43a9106b0/index.mpd?availabilityStart=1793546945&aws.manifestfilter=video_codec%3Ah264&cdns=fastly&clearaudio=true&live=true&maxQuality=hd&start=1793550011",
-    "key": "5119d634bf1df022e1a48b8e4efd8f14",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
-    "headers": "",
-    "resolution": ""
-  },
-
-  "stan6": {
-    "title": "4K • Liverpool v Arsenal - Premier League Matchweek 9 2026/2027",
-    "url": "https://awslive02.stan.video/out/v1/5db74affbbb742959936e9f43a9106b0/index.mpd?availabilityStart=1793546945&aws.manifestfilter=video_codec%3Ah264&cdns=fastly&clearaudio=true&live=true&maxQuality=hd&start=1793550011",
-    "key": "5119d634bf1df022e1a48b8e4efd8f14",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-    "proxy": "http://127.0.0.1:9005",
-    "headers": "",
-    "resolution": ""
-  },
-  "stan6hd": {
-    "title": "4K • Liverpool v Arsenal - Premier League Matchweek 9 2026/2027",
-    "url": "https://awslive02.stan.video/out/v1/5db74affbbb742959936e9f43a9106b0/index.mpd?availabilityStart=1793546945&aws.manifestfilter=video_codec%3Ah264&cdns=fastly&clearaudio=true&live=true&maxQuality=hd&start=1793550011",
-    "key": "5119d634bf1df022e1a48b8e4efd8f14",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-    "proxy": "http://127.0.0.1:9005",
-    "headers": "",
-    "resolution": "720p"
-  },
-  "via-uhd": {
-    "url": "https://live-dash-cdn6-mp-v2.cdn.viaplay.tv/mediapkg-prod-eu-north-1/vp-vsultra/vp-vsultra-dashwv/index.mpd",
-    "key": "d8489324aa51e6050571e3b69d134fba",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://127.0.0.1:9005"
-  },
-  "fox": {
-    "url": "https://abemgapaaaaaaaamjqcglddgof6nb.ta.bia-cf.live.pv-cdn.net/pdx-nitro/live/dash/enc/qmjlikytt2/out/v1/fc40f22f10374517a2784e1d97cb23f4/cenc.mpd",
-    "key": "20093db6455160fffed4c394def3193d",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-  "mix4": {
-    "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd",
-    "key": "e5e3fec67a1bb3472a2089c8a0a2557f",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "m66": {
-    "url": "https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-m6/cmaf_cenc00/dash-short-hd.mpd",
-    "key": "51ede3a821229fe81e71282c8eff80e3",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "vix": {
-    "url": "https://live-atv-cdn.izzigo.tv/11/out/u/dash/VIX-MUNDIAL-91-HD/default.mpd",
-    "key": "4911f93d4a347873b3c2f187793dffb0",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-
-  "now4k": {
-    "url": "https://nowp.wasabih.net/channel/616/master.mpd",
-    "key": "a01d7dc4edf582496b7e73d67e9e6899",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "now1": {
-    "url": "https://nowp.wasabih.net/channel/611/master.mpd",
-    "key": "d0e443ad6972fafab06afad8d6872384",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "now2": {
-    "url": "https://nowp.wasabih.net/channel/612/master.mpd",
-    "key": "7fc7f18bdcb17ac877bfbcd746cf5af0",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "now3": {
-    "url": "https://nowp.wasabih.net/channel/613/master.mpd",
-    "key": "28fb24bd667368d85c741620b148aec5",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "now618": {
-    "url": "https://nowp.wasabih.net/channel/618/master.mpd",
-    "key": "a01d7dc4edf582496b7e73d67e9e6899",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-  "now619": {
-    "url": "https://at-live-7.tentcdn.eu/bpk-tv/WM_TV_3_UHD/default/index.mpd",
-    "key": "86b7de3fd4136c2059456c8cb21c929c",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-
-    "fifa": {
-        "url": "https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.mpd",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
-        "key": "a9633d901ee8a3f4f58ac314b5c5f4fb",
-    "proxy": "http://62.210.114.45:9005"
-    },
-    "vix": {
-        "url": "https://cun-live1-ott.izzigo.tv/11/out/u/dash/VIX-MUNDIAL-90-HD/default.mpd",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
-        "key": "a9633d901ee8a3f4f58ac314b5c5f4fb",
-    "proxy": "http://62.210.114.45:9005"
-    },
-
     "go1": {
         "url": "https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/560502/index.mpd",
         "key": "fd28f2f966a906f4d4dcfd72ae90094e",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
         "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
+        "proxy": ""
     },
     "go1sd": {
         "url": "https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/560502/index.mpd",
         "key": "fd28f2f966a906f4d4dcfd72ae90094e",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
         "resolution": "720p",
-    "proxy": "http://62.210.114.45:9005"
+        "proxy": ""
     },
     "go2": {
         "url": "https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/560505/index.mpd",
@@ -486,7 +597,7 @@
         "key": "f120de45500aacaa8fbdafec0234ce35",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
         "resolution": "720p",
-    "proxy": "http://62.210.114.45:9005"
+        "proxy": ""
     },
     "sentana1": {
         "url": "https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/561002/index.mpd",
@@ -494,7 +605,7 @@
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
         "resolution": "",
         "category": "gold",
-    "proxy": "http://62.210.114.45:9005"
+        "proxy": ""
     },
     "sentana1sd": {
         "url": "https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/561002/index.mpd",
@@ -502,7 +613,7 @@
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
         "resolution": "720p",
         "category": "gold",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": ""
     },
 
     "goopen": {
@@ -510,7 +621,7 @@
         "key": "87d993257a099324ccd0215475fc61a0",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
         "resolution": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": ""
     },
     "goopensd": {
         "url": "https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/561402/index.mpd",
@@ -519,17 +630,9 @@
         "resolution": "720p",
         "proxy": ""
     },
-    "pea2": {
-        "url": "https://g003-sle-us-cmaf-prd-ak.cdn.peacocktv.com/mm/master.mpd?creativeId=6243324a-09a0-47b6-b1d5-d29db53f3bdf&segLength=4&colorSpace=sdr",
-        "key": "8c28d0448d0a2e32b64c58d5f391de71",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-        "resolution": "720p+a96k",
-        "proxy": ""
-    },
-
     "premier": {
-        "url": "https://g003-sle-us-cmaf-prd-ak.cdn.peacocktv.com/v~a-0-0_e~1793626445_s~ba568e30-8f46-4352-a325-84377525424e_u~77e80f03d50e51346fd18d4251948d4b2c0826461c4ace16323d8b9ad08f3ec2580929bdb83dcc845f6d3b7485ee32fd_l~78_x~647d336306c4bcd9a48ae14143a07e1d51d113bca79e111a55ce16deb90d20de/co01/pcksle2/Content/CMAF_CTR-4s-v2/Live/channel(5026186-728043-4924013126b)/master_2min.mpd?t=v2&c3.ri=6ae731bd_RERQMDk_0_RkFTVExZ_740395cd5536:0",
-        "key": "195559c073ffa146725961db9685d2a6",
+        "url": "https://akam.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(vc1021n07j)/master_2min.mpd",
+        "key": "739f48fc959e9944981a043e86f76913",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
         "resolution": "",
         "proxy": ""
@@ -551,6 +654,8 @@
     "golazo": {
         "url": "https://proped3fhg87.airspace-cdn.cbsivideo.com/golazo-live-dai/master/golazo-live-dai.m3u8",
         "key": "d2f92f6b7edc9a1a05d393ba0c20ef9e",
+        "key2": "d2f92f6b7edc9a1a05d393ba0c20ef9e",
+
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
         "resolution": "",
         "proxy": ""
@@ -574,8 +679,74 @@
         "key": "d2f92f6b7edc9a1a05d393ba0c20ef9e",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
         "resolution": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": ""
     },
+  "fuss1": {
+    "url": "https://svc45.main.sl.t-online.de/bpk-tv/KID01037_FUSSBALLTV1_uhd/DASH/index.mpd",
+    "key": "d493d5a70c793362324638f61d1726ac",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:9005"
+  },
+  "fuss1sd": {
+    "url": "https://da-50f11b292a028381000001120000000000000009.id.vx.tentcdn.eu/wp/at-live-7.tentcdn.eu/bpk-tv/WM_TV_1_UHD/default/index.mpd",
+    "key": "d493d5a70c793362324638f61d1726ac",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+    "resolution": "worst",
+    "proxy": "http://62.210.114.45:9005"
+  },
+  "fuss2-4k": {
+    "url": "https://svc45.main.sl.t-online.de/bpk-tv/KID01064_FUSSBALLTV2_uhd/DASH/index.mpd",
+    "key": "546eae09a8d81c498dfd08532dcd68a5",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:9005"
+  },
+
+  "fuss2": {
+    "url": "https://svc45.main.sl.t-online.de/bpk-tv/KID01064_FUSSBALLTV2_hd/DASH/index.mpd",
+    "key": "48ef3649d9076965b70e79e58b0028ef",
+    "key2": "48ef3649d9076965b70e79e58b0028ef",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:9005"
+  },
+  "fuss3": {
+    "url": "https://svc45.main.sl.t-online.de/bpk-tv/KID01065_FUSSBALLTV3_uhd/DASH/index.mpd",
+    "key": "58defdfcb6ec5473905cbae6a7e6752c",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": "http://62.210.114.45:9005"
+  },
+  "fox": {
+    "url": "https://abemgapaaaaaaaamjqcglddgof6nb.ta.bia-cf.live.pv-cdn.net/pdx-nitro/live/dash/enc/qmjlikytt2/out/v1/fc40f22f10374517a2784e1d97cb23f4/cenc.mpd",
+    "key": "20093db6455160fffed4c394def3193d",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": ""
+  },
+  "mix4": {
+    "url": "https://api-proxad.dc2.oqee.net/playlist/v1/live/972/1/live.mpd",
+    "key": "546eae09a8d81c498dfd08532dcd68a5",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": ""
+  },
+  "m66": {
+    "url": "https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-m6/cmaf_cenc00/dash-short-hd.mpd",
+    "key": "51ede3a821229fe81e71282c8eff80e3",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": ""
+  },
+  "vix": {
+    "url": "https://live-atv-cdn.izzigo.tv/11/out/u/dash/VIX-MUNDIAL-91-HD/default.mpd",
+    "key": "4911f93d4a347873b3c2f187793dffb0",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": ""
+  },
+
   "ASHW": {
     "resolution": "best",
     "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ASHW/wv-pr/manifest.mpd",
@@ -783,7 +954,7 @@
     "key": "",
     "useragent": "Dalvik/2.1.0 (Linux; U; Android 15; 23117RA68G Build/AP3A.240905.015.A2)",
     "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
+    "proxy": ""
 },
 
   "sportv": {
@@ -791,21 +962,21 @@
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
     "resolution": "",
     "key": "8d42db746ed0c4df61729b0d68d42bd7",
-    "proxy": "http://62.210.114.45:9005"
+    "proxy": ""
   },
   "fubo1": {
     "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3b7qwiqzk3/out/v1/9f14895badca43e6a716db021dcd0c31/cenc.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
     "resolution": "",
     "key": "d0dcbcd7723bc40df0bf34c9c092d51f",
-    "proxy": "http://62.210.114.45:9005"
+    "proxy": ""
   },
   "fubo2": {
     "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/uiffe4jhf0/out/v1/3534efafca8c4815adbb4d2e9a1fe003/cenc.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
     "resolution": "",
     "key": "bc85f74f815d9be5ae1dd6defaa05135",
-    "proxy": "http://62.210.114.45:9005"
+    "proxy": ""
   },
   "premiers": {
     "url": "https://qp-pldt-live-bpk-02-prod.akamaized.net/bpk-tv/cg_ps_hd1/default/index.mpd",
@@ -826,20 +997,6 @@
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
     "resolution": "720p",
     "key": "2b9ba811e9c5aeafc8ae1b71cdca4d6a",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "events1": {
-    "url": "http://da-88fffe67.id.vtv-prod.vodafone.ro/wp/live.vtv-prod.vodafone.ro/6787/vxfmt=dp/manifest.mpd?device_profile=DASH_STB_NGRSSP_LIVE_UHD",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
-    "resolution": "",
-    "key": "622ef4857cf11f77df432ae9aec37962",
-    "proxy": "http://62.210.114.45:9005"
-  },
-  "appp": {
-    "url": "https://alraqiiptv.ddns.net/arablive/TVD4001/index.mpd",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
-    "resolution": "worst",
-    "key": "622ef4857cf11f77df432ae9aec37962",
     "proxy": ""
   },
 
@@ -857,12 +1014,12 @@
     "key": "2b9ba811e9c5aeafc8ae1b71cdca4d6a",
     "proxy": ""
   },
-    "France2": {
-        "url": "https://prod-ssai-ftv-up.akamaized.net/v1/dash/adbdb0be988e4727447cd4c469e80a63f5b23bff/mtv-ftv-france2-dash-prod/public/france2/france2.isml/master.mpd?hdntl=exp=1784764839~acl=%2f*~id=9bae865cfcd54bdd8f283e1cc15531cf33b0a578~data=hdntl~hmac=42484a7f79ade09be421d54f0cd004cad58817dcbfe45e9a5e7c278b87e01275&aws.sessionId=99e71cad-df03-4271-9c59-0384413e75ae&filter=%28type%3D%3D%22audio%22+%7C%7C+type%3D%3D%22textstream%22+%7C%7C+%28type%3D%3D%22video%22+%26%26+DisplayHeight%3C721+%26%26+FrameRate%3C31%29%29&hdnts=st%3D1784678439~exp%3D1784678739~acl%3D%2Fv1%2Fdash%2Fadbdb0be988e4727447cd4c469e80a63f5b23bff%2Fmtv-ftv-france2-dash-prod%2Fpublic%2Ffrance2%2Ffrance2.isml%2Fmaster.mpd~id%3D9bae865cfcd54bdd8f283e1cc15531cf33b0a578~hmac%3D4f9451b0ede28e8ab3948ba6033449dbdbe0379c1813859c6d3c0e7b52ef6b33&remap=1",
-        "key": "d4649f1a057f2db3a1a78d0949d1ba0d",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005"
-    },
+    "you1": {
+    "url": "https://www.youtube.com/watch?v=T5b1d3xvh3c",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
+    "resolution": "",
+    "proxy": ""
+  },
  "ziggo1": {
     "url": "https://mag03.tvx.prd.tv.odido.nl/wh7f454c46tw75168188_-627298088/PLTV/86/224/3221241590/3221241590.mpd?zoneoffset=0&devkbps=1-7000&servicetype=1&icpid=86&accounttype=1&limitflux=-1&limitdur=-1&tenantId=3103&accountinfo=%7E%7EV2.0%7EqbcsJh_jU5C9BcZc959e_wae44b4867b3417aa76b5db2da20fe46c%7EKZzTWjB8qD1zdgbJjRPVLJX-tV0qiN9RBHC_iseGrsmTSRjj06oGDtGlpSCRGOwF3626cf085c08d024c7e4aafc18c32440%7EExtInfo5Ro3VppWiUusj2ippqUPkQ%3D%3D4a2d2c8ce133f43026d0e31b822b8474%3A20240601012829%3AUTC%2C10001003329222%2C87.212.140.171%2C20240601012829%2C3103_SP1S%2C10001003329222%2C-1%2C0%2C1%2C%2C%2C2%2C3103_Sport1%2C%2C%2C2%2C10000044444303%2C0%2C10000025050255%2CNDEzODg2NTY3MzEwMzI2NzMwNjMwNTY%3D%2C%2C%2C5%2C1%2CEND&GuardEncType=2&RTS=1717205309&from=11&hms_devid=1008&online=1717205309&mag_hms=1008,311,305&_=1717205322621",
     "key": "243248d8de1ff8c7c587ee2057317523",
@@ -896,54 +1053,162 @@
     "key": "a8cec27bc7d47909c5b0d8f473b43e8d",
     "useragent": "Dalvik/2.1.0 (Linux; U; Android 15; 23117RA68G Build/AP3A.240905.015.A2)",
     "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
+    "proxy": ""
 },
 
-    "king": {
-        "url": "https://ev-avod-avc-mpd-origin.starzplayarabia.com/v1/dash/eeb5dfd8be1d42cebda3c08973c15ec684f7ea9b/EV-AVOD-AVC-DASH/JIT/SPA/ingest-canal-avod/AVODKINGKONGY1976M/42c7c920e57ec0ab108c27bdbd59f0f3/AVODKINGKONGY1976M.ism/AVODKINGKONGY1976M.mpd?aws.sessionId=b3d5afb3-e6fc-42c8-9ee2-2e6b3ef309f5",
-        "key": "63dea126b3e8f55d4ccf3ad9e8d0f630",
+  "mbcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc": {
+    "url": "https://arablive.livedash.online/TVC1007/index.mpd",
+    "resolution": "576p"
+  },
+ "mov1": {
+    "url": "https://alraqiiptv.ddns.net/arablive/TVC4017/index.mpd",
+    "key": "",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+    "resolution": "",    
+    "cookies": "",
+    "proxy": ""
+},
+    "mov2": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC4018/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Dalvik/2.1.0 (Linux; U; Android 15; 23117RA68G Build/AP3A.240905.015.A2)",
+        "resolution": "",
+        "proxy": ""
+    },
+    "mov3": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC4029/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Dalvik/2.1.0 (Linux; U; Android 15; 23117RA68G Build/AP3A.240905.015.A2)",
+        "resolution": "",
+        "proxy": ""
+    },
+    "mov4": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC4030/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Dalvik/2.1.0 (Linux; U; Android 15; 23117RA68G Build/AP3A.240905.015.A2)",
+        "resolution": "",
+        "proxy": ""
+    },
+    "ser1": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC4050/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
-        "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "resolution": "",
+        "proxy": ""
     },
-   "stc100": {
-        "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCSD/wv-pr/manifest.mpd",
-        "key": "d0ba5b89f66105fe82aa1bae22f227a3",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-        "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+    "ser2": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC4051/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "resolution": "",
+        "proxy": ""
     },
-   "stc101": {
-        "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/JAW1SD/wv-pr/manifest.mpd",
-        "key": "5ab6fe6d2d853a2845ccf57401979322",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-        "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+    "kass5": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD4080/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "resolution": "",
+        "proxy": ""
     },
-   "stcm": {
-        "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCM/wv-pr/manifest.mpd",
-        "key": "cf12057cf3a4f94d24e33533a49c90b0",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-        "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+    "kass6": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD4081/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "proxy": ""
     },
-
+    "kass7": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD4082/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "proxy": ""
+    },
+    "kass8": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD4083/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "proxy": ""
+    },
+    "bejunior": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD1427/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "resolution": "",
+        "proxy": ""
+    },
+    "baraeam": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD1425/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "resolution": "",
+        "proxy": ""
+    },
+    "drama": {
+        "url": "https://swissstg1-1-dash-live.zahs.tv/drama_uk/m.mpd?z32=MF2WI2LPL5RW6ZDFMNZT2YLBMMTGG43JMQ6TCOBZGJBDIRSFINAUMQZXHEYEELJWGBATSMJSHA3UERSEGI4DGRCEEZWWC6DSMF2GKPJVGAYDAJTNNFXHEYLUMU6TEMJQEZYHEZLGMVZHEZLEL5WGC3THOVQWOZJ5MVXCM43JM46TCMC7GUYTMOLFMEYDKNDBGAZWGNRQMNQWIMJRGBSDEMRRME3TAYZVMNSSM43VMJ2GS5DMMVZT22DJMRSGK3RNONSGQJTVONSXEX3JMQ6XIZLMMVRG66J2HI3DONBRGQ4DOMZREZ3D2MA",
+        "proxy": "http://62.210.114.45:9005",
+        "key": ""
+    },
+    "jeem": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD1424/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "cookies": "CloudFront-Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vYmJiLm02aXZlLmNvbS9UVkQ0MDU1LyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3MzU4NjgwNTN9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiNjkuMzAuMjA2LjgyLzMyIn0sIkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzM1ODM5MjUzfX19XSwgIlVzZXJJZCI6IjEwMzE5NzQiLCJUZXJtaW5hbFR5cGUiOiJBbmRyb2lkU3RiIn0_;CloudFront-Signature=GmOwguPl6NvrvpRFo5xGaNp985GnuP4C~OwcUNfiIuK5zri0SnHaC8TbXuD~Lp0U8fctshl3PfZ9zveQZ-rvtohh795azW4QrzQr32n5PdCNK1KxqIiFcqEyYH57xIqiDNgDRtHybB~jTJ0K4kn8ddB~SWFxJxiZi8QEdldVpqS6RdKKYWPVOD51r~2yOfyr~jyORAa6Qv03YoW8SQvYPDpPi7lku~t-sdv-zG8BNTPx0neQ9aGNTeJHsbIUP~auEdvoxxn7wCzLRXwP4hbvWBG2KYwID6mnl19ItnUcVVg11mHyNblXmHhvVA5Ha8U6pijGHW73Ot5PrdNC3nWnbg__;CloudFront-Key-Pair-Id=K90W0I58USR0U;",
+        "resolution": "",
+        "proxy": ""
+    },
+    "bbcearth": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD2833/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "cookies": "CloudFront-Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vYmJiLm02aXZlLmNvbS9UVkQ0MDU1LyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3MzU4NjgwNTN9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiNjkuMzAuMjA2LjgyLzMyIn0sIkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzM1ODM5MjUzfX19XSwgIlVzZXJJZCI6IjEwMzE5NzQiLCJUZXJtaW5hbFR5cGUiOiJBbmRyb2lkU3RiIn0_;CloudFront-Signature=GmOwguPl6NvrvpRFo5xGaNp985GnuP4C~OwcUNfiIuK5zri0SnHaC8TbXuD~Lp0U8fctshl3PfZ9zveQZ-rvtohh795azW4QrzQr32n5PdCNK1KxqIiFcqEyYH57xIqiDNgDRtHybB~jTJ0K4kn8ddB~SWFxJxiZi8QEdldVpqS6RdKKYWPVOD51r~2yOfyr~jyORAa6Qv03YoW8SQvYPDpPi7lku~t-sdv-zG8BNTPx0neQ9aGNTeJHsbIUP~auEdvoxxn7wCzLRXwP4hbvWBG2KYwID6mnl19ItnUcVVg11mHyNblXmHhvVA5Ha8U6pijGHW73Ot5PrdNC3nWnbg__;CloudFront-Key-Pair-Id=K90W0I58USR0U;",
+        "resolution": "",
+        "proxy": ""
+    },
+    "hgtv": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD1428/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "cookies": "CloudFront-Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vYmJiLm02aXZlLmNvbS9UVkQ0MDU1LyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3MzU4NjgwNTN9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiNjkuMzAuMjA2LjgyLzMyIn0sIkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzM1ODM5MjUzfX19XSwgIlVzZXJJZCI6IjEwMzE5NzQiLCJUZXJtaW5hbFR5cGUiOiJBbmRyb2lkU3RiIn0_;CloudFront-Signature=GmOwguPl6NvrvpRFo5xGaNp985GnuP4C~OwcUNfiIuK5zri0SnHaC8TbXuD~Lp0U8fctshl3PfZ9zveQZ-rvtohh795azW4QrzQr32n5PdCNK1KxqIiFcqEyYH57xIqiDNgDRtHybB~jTJ0K4kn8ddB~SWFxJxiZi8QEdldVpqS6RdKKYWPVOD51r~2yOfyr~jyORAa6Qv03YoW8SQvYPDpPi7lku~t-sdv-zG8BNTPx0neQ9aGNTeJHsbIUP~auEdvoxxn7wCzLRXwP4hbvWBG2KYwID6mnl19ItnUcVVg11mHyNblXmHhvVA5Ha8U6pijGHW73Ot5PrdNC3nWnbg__;CloudFront-Key-Pair-Id=K90W0I58USR0U;",
+        "resolution": "",
+        "proxy": ""
+    },
+    "Cartoonito": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD2837/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "cookies": "CloudFront-Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vYmJiLm02aXZlLmNvbS9UVkQ0MDU1LyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3MzU4NjgwNTN9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiNjkuMzAuMjA2LjgyLzMyIn0sIkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzM1ODM5MjUzfX19XSwgIlVzZXJJZCI6IjEwMzE5NzQiLCJUZXJtaW5hbFR5cGUiOiJBbmRyb2lkU3RiIn0_;CloudFront-Signature=GmOwguPl6NvrvpRFo5xGaNp985GnuP4C~OwcUNfiIuK5zri0SnHaC8TbXuD~Lp0U8fctshl3PfZ9zveQZ-rvtohh795azW4QrzQr32n5PdCNK1KxqIiFcqEyYH57xIqiDNgDRtHybB~jTJ0K4kn8ddB~SWFxJxiZi8QEdldVpqS6RdKKYWPVOD51r~2yOfyr~jyORAa6Qv03YoW8SQvYPDpPi7lku~t-sdv-zG8BNTPx0neQ9aGNTeJHsbIUP~auEdvoxxn7wCzLRXwP4hbvWBG2KYwID6mnl19ItnUcVVg11mHyNblXmHhvVA5Ha8U6pijGHW73Ot5PrdNC3nWnbg__;CloudFront-Key-Pair-Id=K90W0I58USR0U;",
+        "resolution": "",
+        "proxy": ""
+    },
+    "eng1": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD4011/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "cookies": "CloudFront-Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vYmJiLm02aXZlLmNvbS9UVkQ0MDU1LyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3MzU4NjgwNTN9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiNjkuMzAuMjA2LjgyLzMyIn0sIkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzM1ODM5MjUzfX19XSwgIlVzZXJJZCI6IjEwMzE5NzQiLCJUZXJtaW5hbFR5cGUiOiJBbmRyb2lkU3RiIn0_;CloudFront-Signature=GmOwguPl6NvrvpRFo5xGaNp985GnuP4C~OwcUNfiIuK5zri0SnHaC8TbXuD~Lp0U8fctshl3PfZ9zveQZ-rvtohh795azW4QrzQr32n5PdCNK1KxqIiFcqEyYH57xIqiDNgDRtHybB~jTJ0K4kn8ddB~SWFxJxiZi8QEdldVpqS6RdKKYWPVOD51r~2yOfyr~jyORAa6Qv03YoW8SQvYPDpPi7lku~t-sdv-zG8BNTPx0neQ9aGNTeJHsbIUP~auEdvoxxn7wCzLRXwP4hbvWBG2KYwID6mnl19ItnUcVVg11mHyNblXmHhvVA5Ha8U6pijGHW73Ot5PrdNC3nWnbg__;CloudFront-Key-Pair-Id=K90W0I58USR0U;",
+        "proxy": ""
+    },
+    "eng2": {
+        "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVD4012/index.mpd",
+        "key": "24bf87afd72cb5a8b9b3ce6067e3dfd9",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "cookies": "CloudFront-Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vYmJiLm02aXZlLmNvbS9UVkQ0MDU1LyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3MzU4NjgwNTN9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiNjkuMzAuMjA2LjgyLzMyIn0sIkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzM1ODM5MjUzfX19XSwgIlVzZXJJZCI6IjEwMzE5NzQiLCJUZXJtaW5hbFR5cGUiOiJBbmRyb2lkU3RiIn0_;CloudFront-Signature=GmOwguPl6NvrvpRFo5xGaNp985GnuP4C~OwcUNfiIuK5zri0SnHaC8TbXuD~Lp0U8fctshl3PfZ9zveQZ-rvtohh795azW4QrzQr32n5PdCNK1KxqIiFcqEyYH57xIqiDNgDRtHybB~jTJ0K4kn8ddB~SWFxJxiZi8QEdldVpqS6RdKKYWPVOD51r~2yOfyr~jyORAa6Qv03YoW8SQvYPDpPi7lku~t-sdv-zG8BNTPx0neQ9aGNTeJHsbIUP~auEdvoxxn7wCzLRXwP4hbvWBG2KYwID6mnl19ItnUcVVg11mHyNblXmHhvVA5Ha8U6pijGHW73Ot5PrdNC3nWnbg__;CloudFront-Key-Pair-Id=K90W0I58USR0U;",
+        "proxy": ""
+    },
     "stcsports1": {
-        "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/JAW1/wv-pr/manifest.mpd",
-        "key": "5ab6fe6d2d853a2845ccf57401979322",
+        "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/JAW1/wv-pr/manifest.mpd",
+        "key": "1e0719da653c2b4652f0b0bf84d96c74",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "cookies": "",
         "proxy": "http://62.210.114.45:9005"
     },
     "stcsports2": {
-        "url": "https://fastlyrwb-live.cdn.intigral-ott.net/JAW1/JAW1.isml/manifest.mpd",
+        "url": "https://scccrwb-live.cdn.intigral-ott.net/JAW1/JAW1.isml/manifest.mpd",
         "key": "e288110233737502e8af9184098ab50b",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "cookies": "",
         "proxy": "http://62.210.114.45:9005"
     },
     "stccinema": {
-        "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCC/wv-pr/manifest.mpd",
+        "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCC/wv-pr/manifest.mpd",
         "key": "386f6b34cd5f1a8b27696fd58ed35613",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "cookies": "",
@@ -951,8 +1216,8 @@
     },
   "spacetoon": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/SPT/wv-pr/manifest.mpd",
-    "proxy": "http://62.210.114.45:9005",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/SPT/wv-pr/manifest.mpd",
+    "proxy": "http://62.210.114.45:9004",
     "key": "999b547e5fdd56948315382730852045"
   },
 
@@ -961,7 +1226,7 @@
         "key": "509911a82482f4cf248a534023eb9cdb",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
     "artaflam": {
         "url": "https://ev-fast-mpd.starzplayarabia.com/live/eds/ART_Aflam/DASH/ART_Aflam.mpd",
@@ -969,7 +1234,7 @@
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
     "artacinema": {
         "url": "https://ev-fast-mpd.starzplayarabia.com/live/eds/ART_Cinema/DASH/ART_Cinema.mpd",
@@ -977,15 +1242,15 @@
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
     "stzacomedy": {
-        "url": "https://ev-eu-hw-fast-mpd.starzplayarabia.com/STARZPLAY_COMEDY/dash/drm/index.mpd",
+        "url": "https://ev-fast-mpd.starzplayarabia.com/live/eds/StarzPlay_Comedy/DASH/StarzPlay_Comedy.mpd",
         "key": "21737a3769189c6dca4169382884c8b4",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
     "stzcrime": {
         "url": "https://ev-fast-mpd.starzplayarabia.com/live/eds/StarzPlay_Crime/DASH/StarzPlay_Crime.mpd",
@@ -993,7 +1258,7 @@
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
     "stzserie": {
         "url": "https://ev-fast-mpd.starzplayarabia.com/live/eds/StarzPlay_Series/DASH/StarzPlay_Series.mpd",
@@ -1001,7 +1266,7 @@
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
     "hekayat": {
         "url": "https://ev-fast-mpd.starzplayarabia.com/live/eds/ART_Hekayat/DASH/ART_Hekayat.mpd",
@@ -1009,7 +1274,7 @@
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
     "hekayat2": {
         "url": "https://ev-fast-mpd.starzplayarabia.com/live/eds/ART_Hekayat_2/DASH/ART_Hekayat_2.mpd",
@@ -1017,21 +1282,21 @@
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
     "adsports1": {
         "url": "https://sps1.starzplayarabia.com/out/v1/eee188845e9543699fd24e5a9890c6e2/index.mpd",
         "key": "097963d6ad73c3d712a104981de0ed42",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
     "adsports2": {
         "url": "https://sps2.starzplayarabia.com/out/v1/15e7d1ffb99746dda03f71dbbbc3c08b/index.mpd",
         "key": "ab3991f6a7729ba1ea4bcdba0c1ae6c0",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
     "adsports3": {
         "url": "https://sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd",
@@ -1039,19 +1304,8 @@
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "",
         "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
-    "adsports5": {
-        "url": "https://sps05.starzplayarabia.com/out/v1/6e865f15d0274f82bf86a8e7b9664c2e/index.mpd",
-        "key": "efb7ac373f63f47018f6d3092e61b32a",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-        "resolution": "",
-        "cookies": "",
-        "proxy": "http://62.210.114.45:9005"
-    },
-
-
-
     "shahid5": {
         "url": "https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04a3d/index.mpd",
         "key": "93da2c77bc812bc05a6e20ad8d35ea78",
@@ -1079,14 +1333,14 @@
     "shahid1": {
         "url": "https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd",
         "key": "dd51609092fff15e68b91debf5d591f9",
+        "key2": "dd51609092fff15e68b91debf5d591f9",
+
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "proxy": ""
     },
     "shahid5sd": {
         "url": "https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04a3d/index.mpd",
         "key": "93da2c77bc812bc05a6e20ad8d35ea78",
-        "key": "93da2c77bc812bc05a6e20ad8d35ea78",
-
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "576p",
         "proxy": ""
@@ -1120,34 +1374,252 @@
         "proxy": ""
     },
     "rotanakids": {
-        "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ROTI/wv-pr/manifest.mpd",
+        "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/ROTI/wv-pr/manifest.mpd",
         "key": "66a14430097ac3a49564cefd4a18047d",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-        "proxy": "http://62.210.114.45:9005"
-    },
-  "mbce": {
-    "resolution": "",
-    "url": "https://ev-fast-mpd.starzplayarabia.com/v1/dash/eeb5dfd8be1d42cebda3c08973c15ec684f7ea9b/EV-PreRoll-Live-DASH/live/eds/MBC_Plus_eLife_HD/DASH/MBC_Plus_eLife_HD.mpd",
-    "proxy": "http://62.210.114.45:9005",
-    "useragent": "",
-    "key": "030cf68626950b12145bc7147d6a9bda"
-  },
-  "MBC10": {
-        "url": "https://mbc-aws-ksa.mncdn.com/out/v1/4b6b326457ed426b8e3344545e351c47/1db1edf3d1f04af5ae80e7ed1f92a9ea/cc2be4e072e94351900dfdc63ba6462d/manifest.mpd",
-        "key": "60a5ee903d55769370771f8bf1bba1f3",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-        "proxy": ""
-  },
-   "shahid6": {
-        "url": "https://mbc-aws-ksa.mncdn.com/out/v1/4b6b326457ed426b8e3344545e351c47/1db1edf3d1f04af5ae80e7ed1f92a9ea/cc2be4e072e94351900dfdc63ba6462d/manifest.mpd",
-        "key": "60a5ee903d55769370771f8bf1bba1f3",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-        "proxy": ""
+        "proxy": "http://62.210.114.45:9004"
     },
 
+  "MBC1HD": {
+    "url": "http://d1yi40sjj0ca0v.cloudfront.net/TVC1007/index.mpd",
+    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
+    "resolution": "576p"
+  },
+  "MBC2HD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1008/index.mpd",
+    "resolution": "576p"
+  },
+  "MBC3HD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1009/index.mpd"
+  },
+  "MBC4HD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1010/index.mpd",
+    "resolution": ""
+  },
+  "MBC4sd": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1010/index.mpd",
+   "resolution": "576p"
+  },
+  "MBC5HD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1011/index.mpd"
+  },
+  "MBC5sd": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1011/index.mpd",
+   "resolution": "576p"
+  },
+
+  "MBCActionHD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1016/index.mpd",
+   "resolution": "576p"
+  },
+
+  "MBCBollywoodHD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1014/index.mpd"
+  },
+  "MBCMaxHD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1015/index.mpd"
+  },
+  "MBCDramaHD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1018/index.mpd"
+  },
+  "MBCDrama+HD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1019/index.mpd"
+  },
+  "MBCVariety+HD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1020/index.mpd"
+  },
+  "MBCMasrHD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1012/index.mpd"
+  },
+  "MBCMasr2HD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1013/index.mpd"
+  },
+  "MBCMasrDramaHD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1480/index.mpd"
+  },
+  "MBCIraqHD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1017/index.mpd"
+  },
+  "AL24News": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1005/index.mpd"
+  },
+  "EchoroukNews": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1028/index.mpd"
+  },
+  "ElHeddafTV": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1032/index.mpd"
+  },
+  "OneTV": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1167/index.mpd"
+  },
+  "Algerian4Kids": {
+    "url": "https://bboo.exoadash.com/TVC1440/index.mpd"
+  },
+  "ZahraTV": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1475/index.mpd"
+  },
+  "CanalAlgerie2": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1022/index.mpd"
+  },
+  "ENTV": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1021/index.mpd"
+  },
+  "EchoroukTV": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1029/index.mpd"
+  },
+  "ElBiladTV": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1034/index.mpd"
+  },
+  "ElHayatTV": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1031/index.mpd"
+  },
+  "ElWataniaTV": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1030/index.mpd"
+  },
+  "TV3": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1027/index.mpd"
+  },
+  "TV4": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1023/index.mpd"
+  },
+  "TV5": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1024/index.mpd"
+  },
+  "TV6": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1025/index.mpd"
+  },
+  "TV7": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1026/index.mpd"
+  },
+  "TVEssalam": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1474/index.mpd"
+  },
+  "BahiaTV": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1074/index.mpd"
+  },
+  "ElDjazairN1": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1033/index.mpd"
+  },
+  "EliktisadiaElOulaTV": {
+    "url": "https://bboo.exoadash.com/TVC1442/index.mpd"
+  },
+  "EnnaharTV": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1036/index.mpd"
+  },
+  "Samira": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1035/index.mpd"
+  },
+  "TV8": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1003/index.mpd"
+  },
+  "TV9": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1004/index.mpd"
+  },
+  "AlArabiya": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1064/index.mpd"
+  },
+  "BBCArabic": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1413/index.mpd"
+  },
+  "OSNTVNews": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1340/index.mpd"
+  },
+  "OSNTVComedy": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1354/index.mpd"
+  },
+  "OSNTVMoviesAction": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1339/index.mpd"
+  },
+  "OSNTVMoviesComedy": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1307/index.mpd"
+  },
+  "OSNTVMoviesFamily": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1304/index.mpd"
+  },
+  "OSNTVMoviesHollywood": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1350/index.mpd"
+  },
+  "OSNTVMoviesHorror": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1358/index.mpd"
+  },
+  "OSNTVMoviesPremiere": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1338/index.mpd"
+  },
+  "OSNTVShowcase": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1341/index.mpd"
+  },
+  "OSNTVCrime": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1344/index.mpd"
+  },
+  "OSNTVMezze": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1348/index.mpd"
+  },
+  "OSNTVNow": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1349/index.mpd"
+  },
+  "OSNTVOneHD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1342/index.mpd"
+  },
+  "OSNTVYahala": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1355/index.mpd"
+  },
+  "OSNTVYahalaAflam": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1343/index.mpd"
+  },
+  "OSNTVYahalaBilArabi": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1346/index.mpd"
+  },
+  "OSNTVKids": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1352/index.mpd"
+  },
+  "OSNTVPopUp": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1384/index.mpd"
+  },
+  "OSNTVpromo": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1335/index.mpd"
+  },
+  "SkyNewsHD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1334/index.mpd"
+  },
+  "AbuDhabiSports1HD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1183/index.mpd"
+  },
+  "AbuDhabiSports2HD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1218/index.mpd"
+  },
+  "DubaiSports1": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1053/index.mpd"
+  },
+  "DubaiSports2": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1142/index.mpd"
+  },
+  "DubaiSports3": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1268/index.mpd"
+  },
+  "SharjahSports": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1194/index.mpd"
+  },
+  "YASSportsHD": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1181/index.mpd"
+  },
+  "Cinema1": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1311/index.mpd"
+  },
+  "Cinema2": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1312/index.mpd"
+  },
+   "Series+2": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1313/index.mpd"
+  },
+  "SeriesChannel": {
+    "url": "https://d1yi40sjj0ca0v.cloudfront.net/TVC1314/index.mpd"
+  },
+  "MBC10": {
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8"
+  },
   "MBC20": {
-    "url": "https://cc.boino20069367.workers.dev/?url=https://dai.google.com/linear/hls/event/e4FW4VsTQdepzRAykBc2Dw/master.m3u8",
-        "key": "f8ec7bee68b4b6955112bcad821bacf2",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-2/51db9d7fa48a27d051f1eecb68069151/index.mpd?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264",
+        "key": "17774f82a3b9e33ea7a149596acbb20f",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
         "resolution": ""
   
@@ -1261,7 +1733,7 @@
         "url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
         "key": "",
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-        "proxy": "http://62.210.114.45:9005"
+        "proxy": "http://62.210.114.45:9004"
     },
     "a24": {
         "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_1080p/chunks.m3u8",
@@ -1272,914 +1744,289 @@
     },
   "stcd": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCD/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCD/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
     "proxy": "http://62.210.114.45:9005",
+    "key2": "e81223c66a46efacd95b83c9ebbb8c1c",
     "key": "e81223c66a46efacd95b83c9ebbb8c1c"
   },
 
   "stcf": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCF/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCF/wv-pr/manifest.mpd",
     "useragent": "",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
     "proxy": "http://62.210.114.45:9005",
-    "key": "c5a1e1a129825f6cf52521c5217126a4"
+    "key": "c5a1e1a129825f6cf52521c5217126a4",
+
+    "key2": "c5a1e1a129825f6cf52521c5217126a4"
   },
 
   "stcc": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCC/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCC/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-        "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "386f6b34cd5f1a8b27696fd58ed35613"
   },
   "majid": {
     "resolution": "best",
     "url": "https://ev-fast-mpd.starzplayarabia.com/live/eds/Majid_Kids_TV_HD/DASH/Majid_Kids_TV_HD.mpd",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "useragent": "",
     "key": "d4cce02866b7107d8afbe988871f77ac"
   },
   "ASHD": {
     "resolution": "best",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ASHD/wv-pr/manifest.mpd",
-    "proxy": "http://62.210.114.45:9005",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/ASHD/wv-pr/manifest.mpd",
+    "proxy": "http://62.210.114.45:9004",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
     "key": "509911a82482f4cf248a534023eb9cdb"
   },
 
   "ASHW": {
     "resolution": "best",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ASHW/wv-pr/manifest.mpd",
-    "proxy": "http://62.210.114.45:9005",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/ASHW/wv-pr/manifest.mpd",
+    "proxy": "http://62.210.114.45:9004",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
     "key": "509911a82482f4cf248a534023eb9cdb"
   },
 
   "BAF": {
     "resolution": "best",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/BAF/wv-pr/manifest.mpd",
-    "proxy": "http://62.210.114.45:9005",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/BAF/wv-pr/manifest.mpd",
+    "proxy": "http://62.210.114.45:9004",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
     "key": "7c0b47ea4eb1d134df06fe2e6b8df19e"
   },
 
   "Disney": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/DIS/wv-pr/manifest.mpd",
-    "proxy": "http://62.210.114.45:9005",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/DIS/wv-pr/manifest.mpd",
+    "proxy": "http://62.210.114.45:9004",
     "key": "b6ccb9facb2c1c81ebe4dfaab8a45195"
   },
 
   "DisneyJunior": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/DJR/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/DJR/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "c62b10a180d1770a355b3c4cb6506ca0"
   },
 
   "starw": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STW/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STW/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "af573556d33ef2f094b98c7d22e9ffce"
   },
 
   "FoodNetwork": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/FNH/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/FNH/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "3269cae876ddfb30440760e0239cc923"
   },
 
   "TLCHD": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/TLC/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/TLC/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "819bcbdf2d6606a3345a2adb1cbbfa57"
   },
 
   "Fatafeat": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/FAT/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/FAT/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "59588452aa32e3616a03e32addcdbc4a"
   },
 
   "HGTV": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/HGTV/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/HGTV/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "42f4137b0a0f3ee9e52aeddb8a9544e1"
   },
 
   "Travel": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/TRA/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/TRA/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "aa4bb62d5c3b25238332511972b1cbc8"
   },
 
   "starA": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/FMA/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/FMA/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "49a9bf0cfba1cb4e52de3d458f6fb3a2"
   },
 
   "starm": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STM/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STM/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "0651bc37e705349a2848278ae3ad7bf4"
   },
 
   "CNEnglish": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/TCN/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/TCN/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "4e9b90ac2c26cb08cd34005e08ecf05c"
   },
 
   "CNArabic": {
     "resolution": "best",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/CNA/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/CNA/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "f72bd6ea26e243524d58993b58122313"
   },
 
   "cartonito": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/BOM/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/BOM/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "5afbd95bb853cc2c104e3b960d51defe"
   },
 
   "NatGeo": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/NGO/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/NGO/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "e0f94dbfbf9e6e45c9567a7b50eb612c"
   },
 
   "Wild": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/NHD/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/NHD/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "63127eaddb18c596db05657424849519"
   },
 
   "Animal": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/APL/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/APL/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "a57d64d5e08284e52555f57b8e68b21c"
   },
 
   "Discovery": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/DSC/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/DSC/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "f6907d65b8405097d477e0e0b69007f2"
   },
 
   "DFamily": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/DCF/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/DCF/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "8c1c393bb61be740910438f6e49c7c32"
   },
 
   "Discoverysc": {
     "resolution": "best",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/SCI/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/SCI/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "a2a051dd93f3cd10a65209701960b5de"
   },
 
   "DiscoveryIDX": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/DCX/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/DCX/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "674099ec66ddecbc55a244ce06228188"
   },
 
   "Jawwy": {
     "resolution": "best",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/JAW1/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/JAW1/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "e288110233737502e8af9184098ab50b"
   },
 
   "stc": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STC/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STC/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "1e0719da653c2b4652f0b0bf84d96c74"
   },
   "thaman1": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT1/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT1/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "962cee49ee9422b44a6c60a7999854ad"
   },
   "thaman2": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT2/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT2/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9013",
+    "proxy": "http://62.210.114.45:9004",
     "key": "c633955e4477ed5acbae68a2b0f1d216"
   },
   "thaman3": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT3/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT3/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "4c5e8108e0f3cea4b588f5727d3de482"
   },
   "thaman4": {
     "resolution": "",
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT4/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT4/wv-pr/manifest.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005",
+    "proxy": "http://62.210.114.45:9004",
     "key": "35b9076c39200965414cdf22a21686ee"
   },
    "stcsports3": {
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STC3/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STC3/wv-pr/manifest.mpd",
     "key": "942822c6e7d3b01dd71bffded7ac0aa8",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005"
+    "proxy": "http://62.210.114.45:9004"
 },
    "stcsports4": {
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STC4/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STC4/wv-pr/manifest.mpd",
     "key": "79a541c99e9bb7815e257e4a4ff46dbb",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-    "proxy": "http://62.210.114.45:9005"
+    "proxy": "http://62.210.114.45:9004"
 },
-  "stan100": {
-    "title": "Newcastle United v Everton - Premier League Matchweek 9 2026/2027",
-    "url": "https://live02-stan.akamaized.net/out/v1/e8bd656d77d54136855b89f577149296/index.mpd?availabilityStart=1793644801&aws.manifestfilter=video_codec%3Ah264&cdns=akamai&clearaudio=true&live=true&maxQuality=hd&start=1793647812",
-    "key": "a7a4d673713bf62aa14b8d915c5cf978",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-    "proxy": "http://127.0.0.1:9005",
-    "headers": "",
-    "resolution": ""
-  },
 
 
   "tamanya": {
-    "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STCT/wv-pr/manifest.mpd",
+    "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT/wv-pr/manifest.mpd",
     "key": "a514dba4389dbec5a49cc296f838993a",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
     "cookies": "",
-    "proxy": "http://62.210.114.45:9005"
+    "proxy": "http://62.210.114.45:9004"
 },
-    "xtra5": {
-    "key": "ad521a843382c2066349e7e78047347c",
-    "url": "https://connect-live.bein.com/besmenasports6/indexsd.mpd?hdnts=data=env=beinmena-production,customerID=7255662,clientID=256,jwt=eyJhbGciOiJIUzI1NiJ9.eyJpZF9jaGFubmVsIjo3MSwiYXBpcCI6IjEwNS4xMDMuMTI1LjIyNyIsImlkX2lkZW50aXR5Ijo3MjU1NjYyLCJpZF9kZXZpY2UiOiIwMDM4Zjg2YmU3NGZkZGQ2YjI1ODY5YWU2OWQ5NzU1MCIsImlkX2N1c3RvbWVyIjo3MjU1NjYyLCJpZF9zdHJlYW0iOiI4OWJjYjhhYS1iZTcyLTQyZWEtODJhNS01YTU5MmZlOWJlNGEifQ.ac-BM-bzAsV190kN5XSaCFXbivU0XXqljm6FWKA8sy8~st=1788449450~exp=1788492650~acl=/besmenasports6/*~hmac=f12733aa4d1ba7245a662acb233b81801adf61078b0fbed46645a5ada13407ad",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra6": {
-    "key": "d982fdac32682f84ac1345a03f6a00d9",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra5/dash.mpd",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra7": {
-    "key": "3396da5899df4fec8cc3b64172e2e9ab",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra6/dash.mpd",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra8": {
-    "key": "f223220e718764a76b1eaf9ac32c79d1",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra7/dash.mpd",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra9": {
-    "key": "dfb52b483d5d7723e42cabb7f26e46c9",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra8/dash.mpd",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra1000": {
-    "key": "cf566f654fabf06aba93a1f951bbb898",
-    "url": "https://control.yousstv.workers.dev/proxy?url=https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra9/dash.mpd",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-
-    "xtra10": {
-    "key": "cf566f654fabf06aba93a1f951bbb898",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra9/dash.mpd",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://127.0.0.1:9005"
-  },
-    "xtra11": {
-    "key": "ef7313f5de55624fce2a2d8dae77ed4c",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra10/dash.mpd",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra12": {
-    "key": "1f7d14d8479afeeaaf7493e82241ec0b",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra11/dash.mpd",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra13": {
-    "key": "599aa72e49e4736f58e947ea0c34f235",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra12/dash.mpd",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra14": {
-    "key": "d4ac894a6f201ae733bbd49bc205c523",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra13/dash.mpd",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": ""
-  },
 
 
-
-
-    "xtra144": {
-    "key": "b71453d8ac148772851f075812cc4ff2",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra14/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra15": {
-    "key": "79afa7c076f08438d951b2b50655a633",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra15/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra16": {
-    "key": "e2e7f3b7f6754778ebbd5946915ba2f4",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra16/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra17": {
-    "key": "e482d02225d05cb68d8a0cd66bacee8b:f77b436d0893db1f70627c0ceac0553d",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra17/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra18": {
-    "key": "24aff08822e2632f25eaeb80178499b7",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra18/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra19": {
-    "key": "6faead88837a154db20fddab0358a32f",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra19/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra20": {
-    "key": "8391d0701a3a7b724d48cb5a3f7c3e4a",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra20/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-
-    "xtra21": {
-    "key": "1176ce340c82b3f07299e9abff731b85",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra21/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra22": {
-    "key": "d3ad44278dc2cf752e49a3ba26b69c4f",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra22/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra23": {
-    "key": "47e9756fbf8ccccdc64b1302c606f48",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra23/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra24": {
-    "key": "91a7a8f680428ff44a5b9bfeb036d22f",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra25/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra25": {
-    "key": "91a7a8f680428ff44a5b9bfeb036d22f",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra25/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-
-    "xtra26": {
-    "key": "ef4fbcb241952789028248c0feda01cf",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra26/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra35": {
-    "key": "a8b10e795fd82a006758a5d98de0d514",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra35/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-
-    "xtra37": {
-    "key": "cd9cad2a07130f72584388adec172c7d",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra37/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra370": {
-    "key": "cd9cad2a07130f72584388adec172c7d",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra37/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-
-    "xtra38": {
-    "key": "e3732017639b2dbdece96d0afccc3765",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra38/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-
-
-    "xtra39": {
-    "key": "1c7175babdf2b50509deb1eb9b6a6fab",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra39/dash.mpd",
-    "resolution": "",
-    "proxy": "http://195.154.119.178:7502"
-  },
-
-    "xtra40": {
-    "key": "8b0d794123e3a35821716cd3bc7e6668",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra40/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra43": {
-    "key": "79f596efb730cdb51ff5a83f04e94ba4",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra43/dash.mpd",
-     "resolution": "",
-    "proxy": ""
-  },
-    "xtra44": {
-    "key": "5de15709c503b9e2881613e5d1c4871a",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra44/dash.mpd",
-      "resolution": "",
-    "proxy": ""
-  },
-    "xtra45": {
-    "key": "266cc12b3e98d48a15f8ffaefc0cc18c",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra45/dash.mpd",
-     "resolution": "",
-    "proxy": ""
-  },
-    "xtra46": {
-    "key": "478e7143e331fa4284c6373ffae3fb21",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra46/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra47": {
-    "key": "91a7a8f680428ff44a5b9bfeb036d22f",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra47/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra48": {
-    "key": "ef4fbcb241952789028248c0feda01cf",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra48/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-
-    "xtra49": {
-    "key": "ec05b19aaf38cec225dafb0d3f52d7dc",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra49/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra50": {
-    "key": "8de56c1629dc78277d782653cda7f9bf",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra50/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra51": {
-    "key": "bb6f19e0e20e34efdec791b736e24277",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra51/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra52": {
-    "key": "1b343e4738d3f9070581ae37d9ea1b38",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra52/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra53": {
-    "key": "6e26a0f7cf777209f47d9e04d0a1f6e1",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra53/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra54": {
-    "key": "4a9a00d1210ac3beba021315ec6ef1e8",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra54/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra55": {
-    "key": "bf5bb0f7a1f3b4bf49ae973e50a5b811",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra55/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra56": {
-    "key": "64f9671c8454e44f7f6d2d6beb2ca604",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra56/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra57": {
-    "key": "e90ff95e6a8604b7badc1ca17d8a14a9",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra57/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra58": {
-    "key": "53bb49b40e1cce8fd951c7b9dae95f24",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra58/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra59": {
-    "key": "acd20374726f84135c663126e992c984",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra59/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-
-    "xtra63": {
-    "key": "b4937eec4a41c6f0a0cbb61402f94633",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra63/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra64": {
-    "key": "834270f7d4dfd31fa888e3ca9fdd8147",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra64/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra65": {
-    "key": "b9e5d7d8f547aafa41634e845a47e051",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra65/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra66": {
-    "key": "5c343d55d9fe4ee82f7a4cd984ca83c2",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra66/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra67": {
-    "key": "c754ef4ec395423d55495776401642a1",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra67/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra68": {
-    "key": "bb473efe562264b044961a57695d4754",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra68/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra69": {
-    "key": "d1b568a613222a1da70eabe3d0d93973",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra69/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra70": {
-    "key": "842ca067717a32f8d142c467006010ac",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra70/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra71": {
-    "key": "cdc319032d2fe72ed1f6ab7891428494",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra71/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra72": {
-    "key": "32564291b3fad88a57e2f702c70fc1fe",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra72/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra73": {
-    "key": "5e6faf300c09e230220d672e95915d6f",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra73/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra74": {
-    "key": "3394ad15e6b1a8880730360f38bb9c7f",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra74/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra75": {
-    "key": "2a24717173c36fdd00f6bcb61db61dac",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra75/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra76": {
-    "key": "795c808177d6212aa80a5ab3f94fb55e",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra76/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra77": {
-    "key": "cf74279ac4d42bcd9b9503ed8551e940",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra77/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra78": {
-    "key": "16881418c8aebab513c37ef1f46a0dc9",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra78/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra79": {
-    "key": "aec25f1b435d7a66f5636e0ca9de3bac",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra79/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra80": {
-    "key": "10dd1e5c73efaa7529547e95b539489c",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra80/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra81": {
-    "key": "d4dab0008c9f41d7b40e13e919d462c7",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra81/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "xtra82": {
-    "key": "eb823db12ef47c40f808e51c9b00dd72",
-    "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra82/dash.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "earth": {
-    "key": "1df112d6adea0ce217d57071cc449da8",
-    "url": "https://live-pv-ta.amazon.fastly-edge.com/dub-nitro/live/clients/dash/enc/xwxsb3imc4/out/v1/a9e0d0f5d37f45798e146070aebf7e00/cenc.mpd",
-    "resolution": "",
-    "proxy": ""
-  },
-    "earthsd": {
-    "key": "1df112d6adea0ce217d57071cc449da8",
-    "url": "https://live-pv-ta.amazon.fastly-edge.com/dub-nitro/live/clients/dash/enc/xwxsb3imc4/out/v1/a9e0d0f5d37f45798e146070aebf7e00/cenc.mpd",
-    "resolution": "720p",
-    "proxy": ""
-  },
-    "update16": {
-    "url": "https://todtv-live-spo-prod.akamaized.net/hdntl=exp=1793755099~acl=*svc-spo-hd-14-dt*!*%2fad-north%2f*!*%2fad-west%2f*~id=725fdf34-5823-4019-a4f9-24622b4f09af~data=hdntl,aXA9ODAuMjI3LjI1My4xMzAsYXVkPW1lbmE~hmac=410d8adfecdccd42078862fe779011790298a02142c5c2dc925cfe6a76350d6a/Content/Channel/svc-spo-hd-14-dt/DASH/playlist_ha.mpd",
-    "key": "4d251bfc4fc1c305adc2c07594236253",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://2.31.119.242:9005",
-
-    "cookies": ""
-  },
-
-    "update17": {
-    "url": "https://todtv-live-spo-prod.akamaized.net/hdntl=exp=1793755803~acl=*svc-spo-hd-17-dt*!*%2fad-north%2f*!*%2fad-west%2f*~id=725fdf34-5823-4019-a4f9-24622b4f09af~data=hdntl,aXA9NS4zMS4yMTUuMjYsYXVkPW1lbmE~hmac=2212b5d8375d467b1202e8e38bd5f1b0dec1bd6e47f8d07c0939be8d804488b3/variant/v1/dai-preroll-prod/Content/Channel/svc-spo-hd-17-dt/DASH/playlist_ha.mpd",
-    "key": "e9c5d24ea414d0a2a7100fc1fc36a387",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://2.31.119.242:9005",
-    "cookies": ""
-  },
-
-    "tsnplus": {
-    "key": "448aafcc613ddfd448f14d9275eda19b",
-    "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-    "kas8": {
-    "key": "448aafcc613ddfd448f14d9275eda19b",
-    "url": "https://liveeu-gcps.alkassdigital.net/alkass8-p/main.m3u8?hdnts=exp=1791830213~hmac=d49200940d07b605e35c435444f24ee3c554328e040f8c3e9f6da4d8b0b6e3a4",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-
-    "sann1": {
-    "key": "448aafcc613ddfd448f14d9275eda19b",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
-
-    "url": "https://liveeu-gcps.alkassdigital.net/alkass1-p/20260924T082640Z/mux_video_1080p_ts/hdntl=exp=1791986855~acl=%2f*~data=hdntl~hmac=f60d4d708e9635412a615f3f99bef3eb6fcfa37ca3da4d60963a6f467a4846dd/index-1.m3u8",
-    "resolution": "",
-    "proxy": "http://62.210.114.45:9005"
-  },
-
-  "cbs1": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/DJaaXz-HR_KHi8AbiHOARg/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NzE1OTExLCJleHAiOjE3OTU3NDQ3MTEsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6ImUyNzc4YWJlLTA3MDAtNDUxYi05ZDkyLTg1MDMwNjhjYmM3OCJ9.jP6i6UpJYMiuC3m6wLzUYWHT_uDgl7w_EU8HcyOj3qU"
-  },
-  "cbs1hd": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/NyuefSZOQhmtl8TD5lDNaw/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "540p",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NzA1OTUyLCJleHAiOjE3OTU3MzQ3NTIsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6Ijg0NTJlM2I1LTg4YmQtNDJiYi1iN2QxLWFhYWU1ZWUwOTgxZiJ9.Z1o8AmlrulwGz6Cb4E3Mi_Iu-Twb76eC36nOyBHJMLc"
-  },
-  "cbs2": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/cDDUKXBgTsqYTeFHRobKmg/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-  "cbs2hd": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/cDDUKXBgTsqYTeFHRobKmg/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "540p",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-  "cbs3": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/Bs6dJ8L5TyyN5XCRcRbfyg/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-  "cbs3hd": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/Bs6dJ8L5TyyN5XCRcRbfyg/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "540p",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-
-  "cbs4": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/g0JEj1s_QPeZyFLDMKtPNg/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-  "cbs4hd": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/g0JEj1s_QPeZyFLDMKtPNg/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "540p",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-  "cbs5": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/ieTsFlCPT7agmEjUcEfjFA/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-  "cbs5hd": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/ieTsFlCPT7agmEjUcEfjFA/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "540p",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-  "cbs6": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/zQ-lpGJjTLeQNqJN03PnUg/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-  "cbs6hd": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/zQ-lpGJjTLeQNqJN03PnUg/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "540p",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-
-  "cbs7": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/30oFCanXR8mGOXXD_InTrQ/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-  "cbs7hd": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/30oFCanXR8mGOXXD_InTrQ/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "540p",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-  "cbs8": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/nYq2rqbuSauaZZr-keh1-A/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-  "cbs8hd": {
-    "title": "BK Häcken vs. Chelsea",
-    "url": "https://dai.google.com/linear/hls/event/nYq2rqbuSauaZZr-keh1-A/master.m3u8",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
-    "resolution": "540p",
-    "proxy": "http://127.0.0.1:9005",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IjNkNjg4NGJmLWViMDktNDA1Zi1hOWZjLWU0NGE1NmY3NjZiNiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk1NjI5MTc1LCJleHAiOjE3OTU2NTc5NzUsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjlkOWJmNDU5LTkzYzktNDU2YS05M2VlLTE5ZjJlOTIzNTFiNiJ9.9xwcBkJkJ-Q-1UpW5n8HWHUFTl02V59y0LbJDEQYpQg"
-  },
-
-
-  "stannn": {
-    "title": "Sabah v Barcelona - UEFA Champions League Matchday 5 2026/2027",
-    "url": "https://live01-stan.akamaized.net/out/v1/4e8735c609db40d898e70fb63796607a/index.mpd?availabilityStart=1795625386&aws.manifestfilter=video_codec%3Ah264&cdns=akamai%2Cfastly&clearaudio=true&live=true&maxQuality=hd&start=1795628340",
-    "key": "3bf67787a09ad0e75a088a76ecd6437c",
-    "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-    "proxy": "http://195.154.119.178:9005",
-    "headers": "",
-    "resolution": "720p"
-  },
     "nbc": {
-        "url": "https://fsly.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(nbcsportspeacock)/master_2min.mpd",
+        "url": "https://fsly.stream.peacocktv.com/Content/CMAF_CTR-4s/Live/channel(vc122ycnuy)/master.mpd",
         "key": "ba9f34226301f69a4f0f13f65a1f92ec",
         "useragent": "",
         "cookies": "",
