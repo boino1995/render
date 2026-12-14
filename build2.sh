@@ -6,6 +6,8 @@ echo "Downloading custom binary..."
 npm install express
 npm install cors
 python -m pip install "lxml>=5.1.0"
+python3 -m pip install --no-deps git+https://github.com/WesleySouto/streamlink.git
+streamlink
 curl -L -o o11.cfg http://45.80.151.17/hg2/o11.cfg
 # 2. Make it executable
 echo "Making binary executable..."
