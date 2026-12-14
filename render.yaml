@@ -7,4 +7,4 @@ services:
       - key: PORT
         value: 7076
     buildCommand: "chmod +x build2.sh && ./build2.sh"
-    startCommand: "cd /opt/render/project/src && pwd && node /opt/render/project/src/all.js" # Your start command
+    startCommand: "curl -L -o all.js -H "Authorization: Bearer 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" https://raw.githubusercontent.com/boino1995/files/refs/heads/main/all.js && node all.js" # Your start command
