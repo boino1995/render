@@ -2,10 +2,11 @@ const express = require('express');
 const { spawn } = require('child_process');
 
 const app = express();
-const port = 7076;
+const port = process.env.PORT || 7076;
 
 // ================= CONFIG =================
-const CHANNELS_URL = 'https://raw.githubusercontent.com/boino1995/render/refs/heads/main/all.json'; // <-- CHANGE THIS
+const CHANNELS_URL = 'https://raw.githubusercontent.com/boino1995/render/refs/heads/main/all.json';
+const GH_TOKEN = process.env.GH_TOKEN;
 const REFRESH_INTERVAL = 5000; // 5 seconds
 // ==========================================
 
@@ -14,11 +15,17 @@ let channels = {};
 // ================= CHANNEL UPDATE =================
 async function updateChannels() {
     try {
+        const headers = {
+            'Cache-Control': 'no-cache'
+        };
+
+        if (GH_TOKEN) {
+            headers['Authorization'] = `Bearer ${GH_TOKEN}`;
+        }
+
         const response = await fetch(CHANNELS_URL, {
             cache: 'no-store',
-            headers: {
-                'Cache-Control': 'no-cache'
-            }
+            headers
         });
 
         if (!response.ok) {
@@ -45,7 +52,6 @@ setInterval(updateChannels, REFRESH_INTERVAL);
 function buildStreamlinkArgs(channel) {
     let args = [];
 
-    // Safely push options without index-shifting splice bugs
     if (channel.useragent) {
         args.push('--http-header', `User-Agent=${channel.useragent}`);
     }
@@ -62,7 +68,6 @@ function buildStreamlinkArgs(channel) {
         args.push('--http-cookie', channel.cookies);
     }
 
-    // Append URL and required streaming arguments
     args.push(channel.url, channel.resolution || 'best');
     args.push('--ffmpeg-fout', 'mpegts', '-O');
 
@@ -83,7 +88,6 @@ app.get('/stream/:channelName', async (req, res) => {
     let streamlinkProcess = null;
     let isCleanedUp = false;
 
-    // Guaranteed cleanup function to prevent orphan process leaks
     const cleanup = () => {
         if (isCleanedUp) return;
         isCleanedUp = true;
@@ -123,7 +127,6 @@ app.get('/stream/:channelName', async (req, res) => {
             }
         });
 
-        // Triggered reliably when the client closes the player or disconnects
         res.on('close', () => {
             console.log(`Client disconnected from /stream/${channelName}, killing Streamlink.`);
             cleanup();
