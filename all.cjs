@@ -5,7 +5,7 @@ const app = express();
 const port = 7076;
 
 // ================= CONFIG =================
-const CHANNELS_URL = 'http://45.80.151.17/hg2/all.json'; // <-- CHANGE THIS
+const CHANNELS_URL = 'https://raw.githubusercontent.com/boino1995/render/refs/heads/main/all.json'; // <-- CHANGE THIS
 const REFRESH_INTERVAL = 5000; // 5 seconds
 // ==========================================
 
