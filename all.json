@@ -1084,7 +1084,9 @@
     },
     "shahid5sd": {
         "url": "https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04a3d/index.mpd",
+        "key": "93da2c77bc812bc05a6e20ad8d35ea78"
         "key": "93da2c77bc812bc05a6e20ad8d35ea78",
+
         "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
         "resolution": "576p",
         "proxy": ""
