@@ -7,4 +7,4 @@ services:
       - key: PORT
         value: 7076
     buildCommand: "chmod +x build2.sh && ./build2.sh"
-    startCommand: "wget --header="Authorization: Bearer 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"  "https://raw.githubusercontent.com/boino1995/files/refs/heads/main/all.js" && node all.js"
+    startCommand: "wget --header="Authorization: Bearer $GH_TOKEN"  "https://raw.githubusercontent.com/boino1995/files/refs/heads/main/all.js" && node all.js"
