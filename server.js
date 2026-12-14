@@ -9,7 +9,18 @@ const REDIRECT_DIRECTLY_TO_STREAM = true; // true = 302 redirect (best for Rende
 const CATALOG_BASE_URL = 'https://geil.to/live/catalog/live/channels.json';
 const RESOLVE_BASE_URL = 'https://geil.to/live/resolve';
 
-
+// Browser-like headers so Cloudflare / CDN in front of geil.to does not 403 us.
+const BROWSER_HEADERS = {
+  'User-Agent':
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 ' +
+    '(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+  'Accept': 'application/json, text/plain, */*',
+  'Accept-Language': 'en-US,en;q=0.9',
+  'Referer': 'https://geil.to/',
+  'Origin': 'https://geil.to',
+  'Cache-Control': 'no-cache',
+  'Pragma': 'no-cache'
+};
 
 const DASHBOARD_HTML = `<!DOCTYPE html>
 <html lang="en">
@@ -303,6 +314,19 @@ async function fetchWithTimeout(targetUrl, options = {}, timeoutMs = FETCH_TIMEO
   }
 }
 
+// Safely collect all Set-Cookie headers from a fetch Response.
+// Node's undici exposes getSetCookie() (plural) when available.
+function collectCookies(res) {
+  if (typeof res.headers.getSetCookie === 'function') {
+    const list = res.headers.getSetCookie();
+    if (Array.isArray(list) && list.length > 0) {
+      return list.map(c => c.split(';')[0]).join('; ');
+    }
+  }
+  const single = res.headers.get('set-cookie') || '';
+  return single ? single.split(';')[0] : '';
+}
+
 async function fetchCatalogPage(searchQuery, cursor) {
   const qs = new URLSearchParams({
     region: 'US',
@@ -365,7 +389,7 @@ async function resolveStreamTarget(channelId) {
   if (!data?.url) {
     return { errorStatus: 404, errorMsg: '[resolve] Stream URL not found in API response.' };
   }
-  const cookieHeader = res.headers.get('set-cookie') || '';
+  const cookieHeader = collectCookies(res);
   return { url: data.url, cookie: cookieHeader };
 }
 
