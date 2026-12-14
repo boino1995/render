@@ -10,7 +10,6 @@ const CATALOG_BASE_URL = 'https://geil.to/live/catalog/live/channels.json';
 const RESOLVE_BASE_URL = 'https://geil.to/live/resolve';
 
 const BROWSER_HEADERS = {
-  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
   'Referer': 'https://geil.to/',
   'Origin': 'https://geil.to'
 };
