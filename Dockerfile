@@ -4,6 +4,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     python3 \
     python3-pip \
     git \
+    ffmpeg \
     build-essential \
     libxml2-dev \
     libxslt1-dev \
