@@ -241,7 +241,7 @@
     "url": "https://live-dash-cdn1-vp-ln-scst-cdn-viaplay-tv.akamaized.net/vp/wv/vpxtra9/dash.mpd",
     "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
     "resolution": "",
-    "proxy": "http://62.210.114.45:7502"
+    "proxy": ""
   },
     "xtra11": {
     "key": "ef7313f5de55624fce2a2d8dae77ed4c",
