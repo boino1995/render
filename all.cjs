@@ -102,7 +102,7 @@ app.get('/stream/:channelName', async (req, res) => {
 
     try {
         const args = buildStreamlinkArgs(channel);
-        streamlinkProcess = spawn('/opt/render/.local/bin/streamlink', args);
+        streamlinkProcess = spawn('/usr/local/bin/streamlink', args);
 
         res.setHeader('Content-Type', 'video/MP2T');
         streamlinkProcess.stdout.pipe(res);
