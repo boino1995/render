@@ -22,7 +22,7 @@ RUN python3 -m pip install --break-system-packages urllib3 && \
     python3 -m pip install --break-system-packages "lxml>=5.1.0" && \
     python3 -m pip install --break-system-packages --no-deps git+https://github.com/ImAleeexx/streamlink-drm.git && \
     python3 -m pip install --break-system-packages requests pycryptodome certifi pycountry isodate websocket-client trio trio-websocket urllib3
-RUN streamlink
+RUN whereis streamlink
 EXPOSE 10000
 
 CMD ["node", "all.cjs"]
